@@ -3,44 +3,44 @@
   "country": "es",
   "articles": [
     {
-      "title": "¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encuestas",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-va-a-ganar-las-elecciones-la-probabilidad-de-cada-mayoria-segun-las-encuestas.html",
-      "source": "El País Tecnología",
-      "category": "tech",
-      "published": "Thu, 26 Nov 2026 04:30:01 GMT",
-      "summary": "Nuestro modelo ve probable un gobierno de PP y Vox. Pero no está garantizado: el PSOE tiene la tendencia a favor y la derecha se queda corta una de cada seis veces"
-    },
-    {
-      "title": "Voto útil con todas las encuestas: Las opciones de izquierda y derecha en cada provincia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-21/se-ha-movido-el-voto-util-las-opciones-de-izquierda-y-derecha-en-cada-provincia-con-las-ultimas-encuestas.html",
-      "source": "El País Tecnología",
-      "category": "tech",
-      "published": "Fri, 27 Nov 2026 04:30:01 GMT",
-      "summary": "El modelo de EL PAÍS dice que hay 40 escaños en el aire. Consulta a qué partido le sirve más tu voto"
-    },
-    {
-      "title": "Comparador de los programas electorales para las elecciones generales del 29-N",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-25/comparador-de-los-programas-electorales-para-las-elecciones-generales-del-29-n.html",
-      "source": "El País Tecnología",
-      "category": "tech",
-      "published": "Wed, 25 Nov 2026 04:30:01 GMT",
-      "summary": "Conozca las principales propuestas electorales del PP, PSOE, Vox y Frente Amplio de cara a la próxima legislatura"
-    },
-    {
-      "title": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
+      "title": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
       "source": "El País Tecnología",
       "category": "tech",
-      "published": "Sun, 29 Nov 2026 14:00:57 GMT",
-      "summary": "Sánchez ve “una movilización histórica” y Feijóo pide a los españoles que “voten con memoria” | Colau: “Las mujeres hoy no van a estar calladas” | Abascal pide a los abstencionistas que acudan a los colegios electorales para comprobar que nadie ha votado por ellos | Montero: “El voto es un derecho c"
+      "published": "Sun, 29 Nov 2026 18:01:45 GMT",
+      "summary": "A las 14.00, habían votado más del 45,7% ya el máximo en democracia | Sánchez ve “una movilización histórica” y Feijóo pide votar “con memoria”"
     },
     {
-      "title": "Récord histórico de participación en unas elecciones generales a las 14.00: el 45,7% ya ha votado",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n.html",
+      "title": "Récord histórico de participación en unas elecciones generales a las 18.00: el 68,2% ya ha votado",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n-a-las-1800.html",
       "source": "El País Tecnología",
       "category": "tech",
-      "published": "Sun, 29 Nov 2026 13:53:00 GMT",
-      "summary": "La participación a esta hora supera el máximo de la serie histórica, registrado en junio de 1993, cuando a la misma hora ya había votado el 42% de los electores"
+      "published": "Sun, 29 Nov 2026 17:59:37 GMT",
+      "summary": "El porcentaje es casi cinco puntos superior al máximo de la serie histórica, de marzo de 1996, tras un salto de 15 puntos respecto a 2023, el mayor registrado. Cinco comunidades autónomas superan el 70% de participación"
+    },
+    {
+      "title": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-mapa-de-la-participacion-en-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
+      "source": "El País Tecnología",
+      "category": "tech",
+      "published": "Sun, 29 Nov 2026 13:46:42 GMT",
+      "summary": "La participación a las 18.00 ha superado el 68%. Mostramos cómo votó cada lugar en 2023 y en 2019 y cuánta gente ha votado hasta ahora"
+    },
+    {
+      "title": "Las elecciones generales del 29N, en directo | Programa Especial de Vídeo",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-noche-de-las-elecciones-generales-del-29n-en-directo-programa-especial-de-video.html",
+      "source": "El País Tecnología",
+      "category": "tech",
+      "published": "Sun, 29 Nov 2026 17:55:29 GMT",
+      "summary": "Sigue con EL PAÍS la noche electoral con el análisis de nuestros especialistas y todos los sondeos y resultados minuto a minuto"
+    },
+    {
+      "title": "Diez números para seguir el escrutinio de las elecciones de este 29-N",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/diez-numeros-para-seguir-el-escrutinio-de-las-elecciones-de-este-29-n.html",
+      "source": "El País Tecnología",
+      "category": "tech",
+      "published": "Sun, 29 Nov 2026 15:14:08 GMT",
+      "summary": "La mayoría absoluta está en 176. El PP parte de 137; el PSOE, de 121. Vox doblaría sus escaños llegando a 66. Frente Amplio aspira al 10%. Podemos y SALF necesitan un 3% en Madrid"
     },
     {
       "title": "El 75% de los programadores y diseñadores en España ya están cubiertos por bots de IA - Infobae",
@@ -52,19 +52,19 @@
     },
     {
       "title": "El miedo a la inteligencia artificial se instala en las oficinas españolas: más del 60% de los trabajadores ve su puesto en peligro - MARCA",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc1RBSG5TY25Sdkk5U09MOFRfcm8wcVg5ckx2VWtKaVZWZVllT0R6bms2NkJrb2VlVWNOQXAyWmtoM2dlWGlJTmV5cThxbFpITDY4bUdPWFVOR0lJMGtldDY4MFAwdHFwUTlld1JaZzQ1dUJpSkxXVFRSRTNPOFZ5WlJfREoweGd6Qm5VSFFJUVpTNE1uaDNDUVI2Y2x2R01yWEstUUU5aHpFZFFVU0NGMS1RaF80a1VpMExfYVY2MjdEVkVkeFZyYXg4M0hIY0w2dU9LUVhDRkJVMUhMeDQtSkRn0gHiAUFVX3lxTE1sQTg2cUQwWHhCV01vSWJ3M0NlTXRTSmFzWnBPem1yalRNNkEtd0QxYVFNLTBDaVRtU1BlVHV1eUdpVWlFS01GMjBLaHltUVhJUGdIN2lyNTVWTFpIRlU2Uk1GRnM2MTF0b2QwMDE4M3VCN0FfRDhWZkVNOHd1MjRraVkzQVIwbm9YQUVuYTduenRBVDBETEt6SF9DNkhiX1RfSUVvd0FnZUw0cnItLUg2TXJrdHFEckFaUU84Njk2bW9Kd2Z3YVZIVW0yT1NheFplQzhJaVBUbVN3Y2VScV8wVEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbEE4NnFEMFh4QldNb0lidzNDZU10U0phc1pwT3ptcmpUTTZBLXdEMWFRTS0wQ2lUbVNQZVR1dXlHaVVpRUtNRjIwS2h5bVFYSVBnSDdpcjU1VkxaSEZVNlJNRkZzNjExdG9kMDAxODN1QjdBX0Q4VmZFTTh3dTI0a2lZM0FSMG5vWEFFbmE3bnp0QVQwRExLekhfQzZIYl9UX0lFb3dBZ2VMNHJyLS1INk1ya3RxRHJBWlFPODY5Nm1vSndmd2FWSFVtMk9TYXhaZUM4SWlQVG1Td2NlUnFfMFRB0gHiAUFVX3lxTE1sQTg2cUQwWHhCV01vSWJ3M0NlTXRTSmFzWnBPem1yalRNNkEtd0QxYVFNLTBDaVRtU1BlVHV1eUdpVWlFS01GMjBLaHltUVhJUGdIN2lyNTVWTFpIRlU2Uk1GRnM2MTF0b2QwMDE4M3VCN0FfRDhWZkVNOHd1MjRraVkzQVIwbm9YQUVuYTduenRBVDBETEt6SF9DNkhiX1RfSUVvd0FnZUw0cnItLUg2TXJrdHFEckFaUU84Njk2bW9Kd2Z3YVZIVW0yT1NheFplQzhJaVBUbVN3Y2VScV8wVEE?oc=5",
       "source": "Google News",
       "category": "news",
       "published": "Sun, 29 Nov 2026 11:53:11 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc1RBSG5TY25Sdkk5U09MOFRfcm8wcVg5ckx2VWtKaVZWZVllT0R6bms2NkJrb2VlVWNOQXAyWmtoM2dlWGlJTmV5cThxbFpITDY4bUdPWFVOR0lJMGtldDY4MFAwdHFwUTlld1JaZzQ1dUJpSkxXVFRSRTNPOFZ5WlJfREoweGd6Qm5VSFFJUVpTNE1uaDNDUVI2Y2x2R01yWEstUUU5aHpFZFFVU0NGMS1RaF80a1VpME"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbEE4NnFEMFh4QldNb0lidzNDZU10U0phc1pwT3ptcmpUTTZBLXdEMWFRTS0wQ2lUbVNQZVR1dXlHaVVpRUtNRjIwS2h5bVFYSVBnSDdpcjU1VkxaSEZVNlJNRkZzNjExdG9kMDAxODN1QjdBX0Q4VmZFTTh3dTI0a2lZM0FSMG5vWEFFbmE3bnp0QVQwRExLekhfQzZIYl9UX0lFb3dBZ2VMNHJyLS1INk1ya3RxRHJBWl"
     },
     {
-      "title": "Polonia confía a Palantir la inteligencia artificial de su Ejército mientras España busca sustituirla por tecnología propia - El Conciso",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVFkblBNSGpST3ExeVpYdEF6OC1PWEIybUJJZUk4eVY0ZVpZT0hoYkJ4RFhManp5NDBaUDh3amdyUFZXeWotVWY5NUtsWllLWm83NUZ3TWZWeWMwQlNsTk5pNnV0THlNdXlpb2haZGV1LUVCb1J3OUlnM2Zrak0wT3ZhVjdZX1hSVWFwN1dJMklydGN0MVpqdtIBngFBVV95cUxNc0ZINEJoODhad0l5aE5Gc1MtWXdpZHBqNzJKWVhqOTNoMmFMY09ZUHV0S3AyWHh5ekdMbnVPZHBjN1NYZksxVWJHWlpxT2NWRFdaMlFHQjd2eGRiWkRoaFZtQmVPX0dqWEpkSlpmZEpJbUpGVGZRY2ZNS0NyVGtQcW5lMzExMUdWcHNHUW1STFQ0WWFlUUpyb1NCOHBiZw?oc=5",
+      "title": "El impacto de la inteligencia artificial y el valor del criterio humano ante su expansión, a debate en la UC - Universidad de Cantabria Inicio",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LSmlaX2xEc2hxa1RMLTRDXzVURElwSGtVRzNlTm83Mng5SGtqa3VIT0VpbjZBLUdfcld1TlBEY29EOWdOVTR3UVR6TEpkd09jdC1UTDE4V01OY3ZWMFJYT1FCOU1JeW5UT2dYaQ?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Sun, 29 Nov 2026 10:48:25 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVFkblBNSGpST3ExeVpYdEF6OC1PWEIybUJJZUk4eVY0ZVpZT0hoYkJ4RFhManp5NDBaUDh3amdyUFZXeWotVWY5NUtsWllLWm83NUZ3TWZWeWMwQlNsTk5pNnV0THlNdXlpb2haZGV1LUVCb1J3OUlnM2Zrak0wT3ZhVjdZX1hSVWFwN1dJMklydGN0MVpqdtIBngFBVV95cUxNc0ZINEJoODhad0l5aE5Gc1MtWXdpZH"
+      "published": "Tue, 24 Nov 2026 13:29:51 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1LSmlaX2xEc2hxa1RMLTRDXzVURElwSGtVRzNlTm83Mng5SGtqa3VIT0VpbjZBLUdfcld1TlBEY29EOWdOVTR3UVR6TEpkd09jdC1UTDE4V01OY3ZWMFJYT1FCOU1JeW5UT2dYaQ?oc=5\" target=\"_blank\">El impacto de la inteligencia artificial y el valor del criterio humano ante su e"
     },
     {
       "title": "Pronóstico Deportivo vs Barcelona: probabilidades, estadísticas, bajas y predicción IA - Sports Illustrated",
