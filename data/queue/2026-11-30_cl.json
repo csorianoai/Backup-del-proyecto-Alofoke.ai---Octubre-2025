@@ -3,6 +3,14 @@
   "country": "cl",
   "articles": [
     {
+      "title": "Las 2 regiones de Chile que podrían registrar tormentas eléctricas hoy",
+      "url": "https://www.latercera.com/tendencias/noticia/las-2-regiones-de-chile-que-podrian-registrar-tormentas-electricas-hoy/",
+      "source": "La Tercera Tecnología",
+      "category": "tech",
+      "published": "Mon, 30 Nov 2026 14:09:38 +0000",
+      "summary": "La Dirección Meteorológica de Chile (DMC) emitió un aviso por probables tormentas eléctricas, asociadas a una vaguada en altura."
+    },
+    {
       "title": "Está disponible en Chile el examen de sangre que permite detectar el Alzheimer de forma precoz",
       "url": "https://www.latercera.com/tendencias/noticia/esta-disponible-en-chile-el-examen-de-sangre-que-permite-detectar-el-alzheimer-de-forma-precoz/",
       "source": "La Tercera Tecnología",
@@ -35,20 +43,12 @@
       "summary": "La investigación duró dos años y consideró a adultos mayores con un riesgo elevado de desarrollar Alzheimer. Además de publicar sus hallazgos, los autores compartieron recomendaciones generales para la prevención de la enfermedad."
     },
     {
-      "title": "Los gatos en el antiguo Egipto eran maltratados antes de ser momificados, revela un estudio",
-      "url": "https://www.latercera.com/tendencias/noticia/los-gatos-en-el-antiguo-egipto-eran-maltratados-antes-de-ser-momificados-revela-un-estudio/",
-      "source": "La Tercera Tecnología",
-      "category": "tech",
-      "published": "Sun, 29 Nov 2026 12:01:00 +0000",
-      "summary": "Una investigación examinó 131 cráneos de gatos momificados en el antiguo Egipto y encontró que el 62% presentaba patologías, además de lesiones compatibles con mordeduras, golpes y cortes."
-    },
-    {
-      "title": "Google ajusta su negocio en Colombia ante el avance de la inteligencia artificial - Portafolio.co",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZnhIem4wdDZ0SzJoQzlwWDhJTDMwQzdvMm5vd1JnaUVhT0JvTDV5SkthbzFHTEV6VEhRMkRPSkZwakFEQkNXSFhRTUV3OVdVeE9BMk1FMGYxcXhDdFNGN29mSi1BM3B4RDFlOTI2ZU84cnZmLXJzdi1rS0RLUTIwd1dxdUlzeDVhaXJhYUJXeVZoZ1RSc21jOGxLWkkxZXpCMXRhU3M2MldBbkFHOWNfeGpVWThzTERyeTJnZXZfamdzQ0nSAcgBQVVfeXFMTm1meVBBUmF3YThEakxrYVVPSW1PWWtaeFhfTVFIN2htMzNMN3hnUXNrVzhKbDFCd0FxSUMtVlBHdVpYcEk3VU9wRXVFYnUtLVdSUmVqQ3VWS20zWWwwNlJFV2dzeGgtb1dWYnRaNFJIbjZGcUJaOGdCa3c0OGVqd09saV9HOU1RcnZ0Sy1KeHVzZkQ3bmlKYThyLWxKOTlxclczNHZ3dk0xNklWSDZPMy1CSnhyVGhfSE4zYjY0blVoZmVIWTFMd2M?oc=5",
+      "title": "Cómo regular la inteligencia artificial en la justicia sin bloquear la innovación? El debate que enfrenta Chile - LexLatin",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQWgxbkpMdjdlNS1sbXE5TjNtQlBpLWxaXzJfVFlMRmltM2R5WEZBSV9uaDJtdFd1LXJSOTJHdU1uQXZZRGNRMTdzckkzSmNOZWppR25NUW1FQWc3NzJNaUwwb3B2NjBRUkZXQUFnaXFMZXpmeVc2eUpocHVpNThhbXFaNVN4d0dQejFqdDBndkRIRGxIb0VCekhZeWt1cndyN0RxTC1uZ0Z3TWVXRzlMN2dRcjNwX0hBU1E?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Sun, 29 Nov 2026 20:13:16 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZnhIem4wdDZ0SzJoQzlwWDhJTDMwQzdvMm5vd1JnaUVhT0JvTDV5SkthbzFHTEV6VEhRMkRPSkZwakFEQkNXSFhRTUV3OVdVeE9BMk1FMGYxcXhDdFNGN29mSi1BM3B4RDFlOTI2ZU84cnZmLXJzdi1rS0RLUTIwd1dxdUlzeDVhaXJhYUJXeVZoZ1RSc21jOGxLWkkxZXpCMXRhU3M2MldBbkFHOWNfeGpVWThzTERyeT"
+      "published": "Thu, 26 Nov 2026 15:06:48 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQQWgxbkpMdjdlNS1sbXE5TjNtQlBpLWxaXzJfVFlMRmltM2R5WEZBSV9uaDJtdFd1LXJSOTJHdU1uQXZZRGNRMTdzckkzSmNOZWppR25NUW1FQWc3NzJNaUwwb3B2NjBRUkZXQUFnaXFMZXpmeVc2eUpocHVpNThhbXFaNVN4d0dQejFqdDBndkRIRGxIb0VCekhZeWt1cndyN0RxTC1uZ0Z3TWVXRzlMN2dRcjNwX0hBU1"
     },
     {
       "title": "La inteligencia artificial ya influye en las compras de los chilenos, ¿quién decide qué comprar? - Universidad Católica de la Santísima Concepción",
@@ -59,12 +59,12 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQndsMXJDdTdScEJ1SE03dDBYMDNBUG15TUtQOWdlZ19pMlpMNlZQdktmUU1VRHZQaVRwelgwbmEwamNrc1BrcnRxV09RdXNrYTVMREctZDBBejV5Y0RXZ3RELWRBUGpfaTVzdDA5aDFucXFjNXFYZnZVZWc4MVluQWpjWHAzU3E1dEFvMnh2TTFlU0J6MXdXRGZMQlNjZTZLa012bEtDRS1GM25GZV81N1JqM1hQT1QySG"
     },
     {
-      "title": "La diplomacia de la inteligencia artificial: ética, política exterior y gobernanza global - Universidad de Chile",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0lPbkJPT09jNmhUSjVvS2ZZYjNyVEtaaU1vd2J6SVgwRG1HcjhpYXlwQndzeUtSQlJXbFJhZ2RHUjlKVHczVDN3RThJTndTYzVtUjFGZ1dBU1YzMU0wS05iYUlmckVuVFlER1g1cjRFY0s0WHRrQ1VwM3h4aVFXdGppcw?oc=5",
+      "title": "Google ajusta su negocio en Colombia ante el avance de la inteligencia artificial - Portafolio.co",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZnhIem4wdDZ0SzJoQzlwWDhJTDMwQzdvMm5vd1JnaUVhT0JvTDV5SkthbzFHTEV6VEhRMkRPSkZwakFEQkNXSFhRTUV3OVdVeE9BMk1FMGYxcXhDdFNGN29mSi1BM3B4RDFlOTI2ZU84cnZmLXJzdi1rS0RLUTIwd1dxdUlzeDVhaXJhYUJXeVZoZ1RSc21jOGxLWkkxZXpCMXRhU3M2MldBbkFHOWNfeGpVWThzTERyeTJnZXZfamdzQ0nSAcgBQVVfeXFMTm1meVBBUmF3YThEakxrYVVPSW1PWWtaeFhfTVFIN2htMzNMN3hnUXNrVzhKbDFCd0FxSUMtVlBHdVpYcEk3VU9wRXVFYnUtLVdSUmVqQ3VWS20zWWwwNlJFV2dzeGgtb1dWYnRaNFJIbjZGcUJaOGdCa3c0OGVqd09saV9HOU1RcnZ0Sy1KeHVzZkQ3bmlKYThyLWxKOTlxclczNHZ3dk0xNklWSDZPMy1CSnhyVGhfSE4zYjY0blVoZmVIWTFMd2M?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Fri, 27 Nov 2026 15:29:50 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0lPbkJPT09jNmhUSjVvS2ZZYjNyVEtaaU1vd2J6SVgwRG1HcjhpYXlwQndzeUtSQlJXbFJhZ2RHUjlKVHczVDN3RThJTndTYzVtUjFGZ1dBU1YzMU0wS05iYUlmckVuVFlER1g1cjRFY0s0WHRrQ1VwM3h4aVFXdGppcw?oc=5\" target=\"_blank\">La diplomacia de la inteligencia artificial: étic"
+      "published": "Sun, 29 Nov 2026 20:13:16 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZnhIem4wdDZ0SzJoQzlwWDhJTDMwQzdvMm5vd1JnaUVhT0JvTDV5SkthbzFHTEV6VEhRMkRPSkZwakFEQkNXSFhRTUV3OVdVeE9BMk1FMGYxcXhDdFNGN29mSi1BM3B4RDFlOTI2ZU84cnZmLXJzdi1rS0RLUTIwd1dxdUlzeDVhaXJhYUJXeVZoZ1RSc21jOGxLWkkxZXpCMXRhU3M2MldBbkFHOWNfeGpVWThzTERyeT"
     },
     {
       "title": "“Si creamos una especie o criatura más inteligente que nosotros, es ridículo pensar que vamos a fijar las reglas”: Santiago Bilinkis advirtió sobre los riesgos de la inteligencia artificial y alertó sobre sus límites - Infobae",
