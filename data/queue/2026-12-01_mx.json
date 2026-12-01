@@ -3,6 +3,30 @@
   "country": "mx",
   "articles": [
     {
+      "title": "Amazon desafía a las IA chinas con un modelo abierto que cualquiera puede descargar",
+      "url": "https://expansion.mx/tecnologia/2026/12/01/amazon-ergo-inteligencia-artificial-modelos-chinos",
+      "source": "Expansión Tecnología",
+      "category": "tech",
+      "published": "Tue, 01 Dec 2026 20:37:12 GMT",
+      "summary": "Ergo, el nuevo modelo de la compañía, podrá descargarse, modificarse e integrarse en productos comerciales sin pagar por una licencia. Su apuesta para competir se centra en la velocidad y el costo."
+    },
+    {
+      "title": "Profeco probó nueve tabletas y solo tres superaron las 6.5 horas de batería; una cuesta 7,194 pesos menos que el iPad",
+      "url": "https://expansion.mx/tecnologia/2026/12/01/profeco-tabletas-mejor-bateria-mas-baratas-ipad-2026",
+      "source": "Expansión Tecnología",
+      "category": "tech",
+      "published": "Tue, 01 Dec 2026 19:03:04 GMT",
+      "summary": "El rendimiento del procesador tuvo el mayor peso en la evaluación de Profeco, que también detectó omisiones en las garantías de los equipos."
+    },
+    {
+      "title": "Amazon y OpenAI ofrecen hasta 50,000 dólares a empresas para reforzar su ciberseguridad",
+      "url": "https://expansion.mx/tecnologia/2026/12/01/openai-amazon-aws-alianza-ciberseguridad-creditos-empresas",
+      "source": "Expansión Tecnología",
+      "category": "tech",
+      "published": "Tue, 01 Dec 2026 16:30:17 GMT",
+      "summary": "Las dos tecnológicas buscan ayudar a las empresas a detectar y corregir fallas de seguridad antes de que los ciberdelincuentes puedan aprovecharlas."
+    },
+    {
       "title": "Nvidia refuerza control de chips de IA hacia China tras escándalo de Jensen Huang",
       "url": "https://expansion.mx/tecnologia/2026/11/30/nvidia-refuerza-controles-chips-china-espionaje-jensen-huang",
       "source": "Expansión Tecnología",
@@ -19,28 +43,20 @@
       "summary": "El crecimiento de las compras en línea y las nuevas modalidades de fraude están cambiando la relación de los consumidores con la tecnología."
     },
     {
-      "title": "Usuarios reportan fallas en el servicio de Totalplay",
-      "url": "https://expansion.mx/tecnologia/2026/11/28/usuarios-reportan-fallas-en-el-servicio-de-totalplay",
-      "source": "Expansión Tecnología",
-      "category": "tech",
-      "published": "Sat, 28 Nov 2026 22:13:48 GMT",
-      "summary": "La empresa aceptó el problema este sábado 28 de noviembre a través de redes sociales."
+      "title": "IA en México: solo 13% de las empresas usuarias tiene una adopción avanzada - Expansión",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRXowc0JYWjlQekswejNFRjNOT2xIdlNkSFFwZ0x1c2c1V1VQZGN2OFVPNE1HelluUV9RWlZYZnRhcmFZU0ZnVnlUbFU5ZnQwYTRuMHBfc2xkUWJGZERyQ1JRdzIxU2hLS3BVU2ZNR2Y1VzlDOEhGZGE4OHc5cHFpZjlCUXdoYm1aWkM0U1otR19lVTRuT21ldDVHb3RPLUZyTFHSAa8BQVVfeXFMTkNINlh4NGxoZ2o5VV91bDhWTlMwRF9HTUdRa05vU2dMbGpwclZuRGVmX1ZDMDFnSmRWdUNUWU5KRlU2eGlONVN3UlJnS0VLQVNUb29WTGVwTDZacmJtZEI0Q1MtQ0xEOTJCZzNLd1hkLU1CSDZPZFVGcHFaWDBUV0ZlOXFtVEY4ak1ESGtVSFExYjlzcFJmaThnYWExY01KU2hLRUViZldBQk5nT0p1NA?oc=5",
+      "source": "Google News",
+      "category": "news",
+      "published": "Tue, 01 Dec 2026 19:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPRXowc0JYWjlQekswejNFRjNOT2xIdlNkSFFwZ0x1c2c1V1VQZGN2OFVPNE1HelluUV9RWlZYZnRhcmFZU0ZnVnlUbFU5ZnQwYTRuMHBfc2xkUWJGZERyQ1JRdzIxU2hLS3BVU2ZNR2Y1VzlDOEhGZGE4OHc5cHFpZjlCUXdoYm1aWkM0U1otR19lVTRuT21ldDVHb3RPLUZyTFHSAa8BQVVfeXFMTkNINlh4NGxoZ2o5VV"
     },
     {
-      "title": "Me llevé la Huawei MatePad Pro de viaje y descubrí qué le falta para reemplazar una laptop",
-      "url": "https://expansion.mx/tecnologia/2026/11/28/huawei-matepad-pro-12-resena-ventajas-desventajas",
-      "source": "Expansión Tecnología",
-      "category": "tech",
-      "published": "Sat, 28 Nov 2026 13:00:33 GMT",
-      "summary": "Si bien la Huawei MatePad Pro de 12 pulgadas ofrece un equilibrio entre portabilidad y productividad, la experiencia de trabajo todavía depende de las aplicaciones que cada usuario necesita en su día a día."
-    },
-    {
-      "title": "Hackers vulneran la nube militar de EU operada por Microsoft, Amazon, Google y Oracle",
-      "url": "https://expansion.mx/tecnologia/2026/11/27/hackers-ciberataque-cloud-one-fuerza-aerea-estados-unidos",
-      "source": "Expansión Tecnología",
-      "category": "tech",
-      "published": "Fri, 27 Nov 2026 16:38:54 GMT",
-      "summary": "El ataque afectó a Cloud One, una de las mayores plataformas de computación en la nube de la Fuerza Aérea estadounidense, que gestiona desde información del personal hasta sistemas de seguimiento de misiles."
+      "title": "Inteligencia artificial y trazabilidad transforman el control de calidad en la industria - MexicoIndustry",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYnpDUWtpSXRiTW02d2pNMzhVb21LdlpFcXQxYlpxUkFtbGxQeWg3MWpRMmpFeDZpTVRJV0dhZmNQSDR5LUdidEpacWJhdV9qM1RqRlRKMW1pRkV0QXdORVdiajIwQXJmUmVNOGNZSzd4TmdnOWh1NnpBcWlpMTZmN0JzN2VhSDVHZnNYUWFlMDd3Y21sSldvLV8wZzA5T3ZmT1VWZGdJWWhtSjFPNkhUdTUxbmFPVjVoMEtRYXcyWGg?oc=5",
+      "source": "Google News",
+      "category": "news",
+      "published": "Tue, 01 Dec 2026 21:17:58 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYnpDUWtpSXRiTW02d2pNMzhVb21LdlpFcXQxYlpxUkFtbGxQeWg3MWpRMmpFeDZpTVRJV0dhZmNQSDR5LUdidEpacWJhdV9qM1RqRlRKMW1pRkV0QXdORVdiajIwQXJmUmVNOGNZSzd4TmdnOWh1NnpBcWlpMTZmN0JzN2VhSDVHZnNYUWFlMDd3Y21sSldvLV8wZzA5T3ZmT1VWZGdJWWhtSjFPNkhUdTUxbmFPVjVoME"
     },
     {
       "title": "La formación universitaria en México se reinventa frente a la Inteligencia Artificial - El Economista",
@@ -51,20 +67,28 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUkxqLXZjNjc0T3pRTkxaM0pEcUFXMnNxbTlsU1NkVGlUZjFZSVEtcmRRY21CeC1mMmtWUHBvQXJGSXJHdW1vYkdFTUNKLWlIbzFzZG1RR3FyeEw4cUJobWEwemktSFJWbnZSR3FUZ2RjcC1RN2FpZXBVSnRlYUVxWXJJZ2ZjdU1xLXY0NnVablJpTE1veUZVUEp5a1kwSGJQUmhhRl8tMnN4TjZPLXFvRUlOdkNsX3ozSm"
     },
     {
-      "title": "¿Qué es la Inteligencia Artificial (IA)? - IBM",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95QlJub0dzRHdjVnBTV0U0QjdWYjMtQkFVSHJwQ1RtTnlDVkZQM196emdwRU1HZjFLYnVLNF9VWkZxRW5UbDI3RF9Ob2RXX05QazhZTEpvY2ZSS0dtOExjXzBZSDVDeDZ3ZjRRM1B4aw?oc=5",
+      "title": "Soko: la startup de IA que ya indexa 27 mil lugares en CDMX - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORV9OTTFNTXZSendsQXVpRERPYmlnWVV0ejZwdG9kenVFMHcxbXAyV1NESGxuVHlUY2xHd2I2anJBazdpRnlKeGotTDJrelcxbU9uWHY5Tnk3WnlYS05rVTJ2cG5mU2RqMjBXa185dXRNdmt5eVlBQlVieHRZdFlydDZoeGF0cC1hcFh0TVVuaDZTZjQ?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE95QlJub0dzRHdjVnBTV0U0QjdWYjMtQkFVSHJwQ1RtTnlDVkZQM196emdwRU1HZjFLYnVLNF9VWkZxRW5UbDI3RF9Ob2RXX05QazhZTEpvY2ZSS0dtOExjXzBZSDVDeDZ3ZjRRM1B4aw?oc=5\" target=\"_blank\">¿Qué es la Inteligencia Artificial (IA)?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\""
+      "published": "Thu, 26 Nov 2026 19:33:47 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxORV9OTTFNTXZSendsQXVpRERPYmlnWVV0ejZwdG9kenVFMHcxbXAyV1NESGxuVHlUY2xHd2I2anJBazdpRnlKeGotTDJrelcxbU9uWHY5Tnk3WnlYS05rVTJ2cG5mU2RqMjBXa185dXRNdmt5eVlBQlVieHRZdFlydDZoeGF0cC1hcFh0TVVuaDZTZjQ?oc=5\" target=\"_blank\">Soko: la startup de IA que y"
     },
     {
-      "title": "Pitz: IA para 2,200 talleres en México y Brasil - El Ecosistema Startup",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWDZuWGtNWjg1WTdvMU93S3IzOHE2YVlrR3NXNG9FczJTWU5HVGNSLUp4NU9rRzNuQ2hGMXBUNUVxaW9nd2JrMk4zRHZhZ2JzdGNQWnl6LUVkSnF3bzhOVXRsSjZLdkFjc25YQ3o4cEN4eFBNWTdWZG1mQ2pJdTB1Y1RB?oc=5",
+      "title": "México lidera en América Latina la creación de startups de IA física, según AWS - Funds Society",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFh2RGMxTWlqMUl1Rml5SnNEZmVHUVlxRU5pVHh4Qk8yek1aSl9pZW54cXd4SnlHcmIzdkZhWnVLLTFfNHFRbnlGNnhZRlREQVhFNmF0U2hCdU1SX2hRVk41cXMwTk5VdC1KVXFQUW56WFR0NDdjZ1prQ0tKTXVuRW5ncDF6dndLU0wxemhDa1JZWVFRZy1BaVluN2E4Vk93N1duS014VS16NkNLY2drZnh2Mlo0QjVwN3M5TGgxUTRWNUw4dE9RSg?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Tue, 01 Dec 2026 12:18:24 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOWDZuWGtNWjg1WTdvMU93S3IzOHE2YVlrR3NXNG9FczJTWU5HVGNSLUp4NU9rRzNuQ2hGMXBUNUVxaW9nd2JrMk4zRHZhZ2JzdGNQWnl6LUVkSnF3bzhOVXRsSjZLdkFjc25YQ3o4cEN4eFBNWTdWZG1mQ2pJdTB1Y1RB?oc=5\" target=\"_blank\">Pitz: IA para 2,200 talleres en México y Brasil</a>"
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFh2RGMxTWlqMUl1Rml5SnNEZmVHUVlxRU5pVHh4Qk8yek1aSl9pZW54cXd4SnlHcmIzdkZhWnVLLTFfNHFRbnlGNnhZRlREQVhFNmF0U2hCdU1SX2hRVk41cXMwTk5VdC1KVXFQUW56WFR0NDdjZ1prQ0tKTXVuRW5ncDF6dndLU0wxemhDa1JZWVFRZy1BaVluN2E4Vk93N1duS014VS16NkNLY2drZnh2Mlo0QjVwN3"
+    },
+    {
+      "title": "México: 35,6% de empresas con IA ya ajustó contrataciones - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU0pIampNRzBtWEo4LUpsMzVDZjlWd3NXR2p1UlBROVZXdDZqVTczMWZFX0c1SmwzelhtV3FKRXJqVFZGRlZTQ0JnTk5faHBROXdLYmlJRmVfWEQ3LXp3d1Ntd3liWW5wcVFnMjJ1ZHllcEJGcnh0VXN3Mk1FUnh4Wm1tMXRhRzJFUWk2Y1N3?oc=5",
+      "source": "Google News",
+      "category": "news",
+      "published": "Mon, 30 Nov 2026 22:51:27 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOU0pIampNRzBtWEo4LUpsMzVDZjlWd3NXR2p1UlBROVZXdDZqVTczMWZFX0c1SmwzelhtV3FKRXJqVFZGRlZTQ0JnTk5faHBROXdLYmlJRmVfWEQ3LXp3d1Ntd3liWW5wcVFnMjJ1ZHllcEJGcnh0VXN3Mk1FUnh4Wm1tMXRhRzJFUWk2Y1N3?oc=5\" target=\"_blank\">México: 35,6% de empresas con IA ya"
     },
     {
       "title": "Reúne Monterrey a líderes tecnológicos en foro “MTY Tech Forum 2026” para analizar el futuro de la IA - Gobierno de Monterrey",
@@ -89,30 +113,6 @@
       "category": "news",
       "published": "Fri, 13 Nov 2026 08:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEliNEIwVmFfTUZidlpxWVZKWVBVYnRoRGxDNGY2dHgzQ3JnRlRBLUMwaW9Wc0Y1OXR1dzNvcFpvbjhrcG1IZW1iU3d5WkRZbHY0dF9hNC14VG1Sbjl5UmdWOHNqYTUydmoyUndITVNjYVd3ZW1NUnpvVTRqQUZUWHh6alRwVGZQR1lrbUp6cUFEZlJsU21oZjVvOGVUcmZCVlhVT1prN2M3dw?oc=5\" target=\"_blan"
-    },
-    {
-      "title": "BBVA México regalará licencias de ChatGPT Go a sus 34 millones de clientes - BBVA",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdk5nV3pGcVgzVlNDQmRJODJBTm9NSzFSWXRIYzdrcFdsTE92SlJwQTNxTHB5dUFxRmhKQlRGX3ZraERDMllVS3ltbmwxaXVmcXNCTnB2a2phUlJHcE9nWEZnREN1bnl1YTdpQzN5X1JEUVJSRkwzQzVPbGthcWtxcGFVVHl4RmxnMy1KWGlCUWhyS3NEUjBVZlBDbHJraVpOendzNDVXYlBrTnhzQ2Z6eEVJUQ?oc=5",
-      "source": "Google News",
-      "category": "news",
-      "published": "Thu, 22 Jan 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQdk5nV3pGcVgzVlNDQmRJODJBTm9NSzFSWXRIYzdrcFdsTE92SlJwQTNxTHB5dUFxRmhKQlRGX3ZraERDMllVS3ltbmwxaXVmcXNCTnB2a2phUlJHcE9nWEZnREN1bnl1YTdpQzN5X1JEUVJSRkwzQzVPbGthcWtxcGFVVHl4RmxnMy1KWGlCUWhyS3NEUjBVZlBDbHJraVpOendzNDVXYlBrTnhzQ2Z6eEVJUQ?oc=5\" t"
-    },
-    {
-      "title": "Poniendo a prueba anuncios en ChatGPT - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTelhZci05LUFCZE55TDVHcy1tQ2M2TTJBY196dDZYWHpkQ2NSR25iUEFKdzdSaGFpWXc4cHRkbko5N2c3OGQtSG1UaTNhVlVKNUxVbzhSUHdCVlpIT3BFMlRkWDY?oc=5",
-      "source": "Google News",
-      "category": "news",
-      "published": "Tue, 10 Feb 2026 02:22:12 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTelhZci05LUFCZE55TDVHcy1tQ2M2TTJBY196dDZYWHpkQ2NSR25iUEFKdzdSaGFpWXc4cHRkbko5N2c3OGQtSG1UaTNhVlVKNUxVbzhSUHdCVlpIT3BFMlRkWDY?oc=5\" target=\"_blank\">Poniendo a prueba anuncios en ChatGPT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>"
-    },
-    {
-      "title": "ChatGPT ya tendrá anuncios en México: OpenAI confirma expansión de su piloto publicitario - ITSitio",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRUJZZHh5X1NkRE9XZTl6TnZLaWI0R2FMU0F0TnEzdmx6MXBlUDRzQ1lkai1LUzFhZlA3aHdEeWp1UHB2Z0xib2lTVThsU2pHbGh5ZEl1M2dGVmF6WW9QUEdsb2FPS3YzZDlvdXpJaXViN05ET1NIV3BQQWFjQlVjRzFzdHB6UnRGRkdiSWxwZ3UteEM1RmRVSWY1WVprc3MxOEExUzM0VmVfOVB0eGQxVFlHVVpFVGRJeUllWkl1YlBhRE1DdUkyVnFFcnpFeERWVVh1ZHpoTQ?oc=5",
-      "source": "Google News",
-      "category": "news",
-      "published": "Tue, 12 May 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRUJZZHh5X1NkRE9XZTl6TnZLaWI0R2FMU0F0TnEzdmx6MXBlUDRzQ1lkai1LUzFhZlA3aHdEeWp1UHB2Z0xib2lTVThsU2pHbGh5ZEl1M2dGVmF6WW9QUEdsb2FPS3YzZDlvdXpJaXViN05ET1NIV3BQQWFjQlVjRzFzdHB6UnRGRkdiSWxwZ3UteEM1RmRVSWY1WVprc3MxOEExUzM0VmVfOVB0eGQxVFlHVVpFVGRJeU"
     }
   ],
   "count": 14
