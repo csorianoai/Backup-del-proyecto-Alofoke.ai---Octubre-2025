@@ -3,6 +3,14 @@
   "country": "ar",
   "articles": [
     {
+      "title": "Spotify Wrapped 2026 ya está disponible: \"Así sonó tu año\", cómo ver tu resumen musical y descubrir tus artistas favoritos",
+      "url": "https://www.clarin.com/tecnologia/spotify-wrapped-2026-disponible-sono-ano-ver-resumen-musical-descubrir-artistas-favoritos_0_8hymrRY1sV.html",
+      "source": "Clarín Tecnología",
+      "category": "tech",
+      "published": "Wed, 02 Dec 2026 13:13:07 +0000",
+      "summary": "<ul><li>La plataforma lanzó su tradicional balance personalizado este miércoles 2 de diciembre. </li><li>Los usuarios pueden descubrir cuáles fueron sus artistas y canciones más escuchados, cuántos minutos pasaron reproduciendo música y qué sorpresas incorpora la nueva edición.</li></ul>"
+    },
+    {
       "title": "Los ciberdelincuentes ahora apuntan a los celulares: cómo operan y qué hacer para proteger tu dinero",
       "url": "https://www.clarin.com/tecnologia/ciberdelincuentes-ahora-apuntan-celulares-operan-hacer-proteger-dinero_0_UdSfGaqVQp.html",
       "source": "Clarín Tecnología",
@@ -33,14 +41,6 @@
       "category": "tech",
       "published": "Mon, 30 Nov 2026 12:08:35 +0000",
       "summary": "<ul><li>El diario The Wall Street Journal reveló que la operación tiene el visto bueno de Elon Musk y que podría concretarse antes de fin de año.</li><li>Qué trabas podría encontrar entre los inversionistas, los entes reguladores y ante el control demócrata del Congreso de los Estados Unidos.</li></"
-    },
-    {
-      "title": "Los 10 acontecimientos tecnológicos de 2026 que marcaron un año de avances, escándalos y sorpresas",
-      "url": "https://www.clarin.com/tecnologia/10-acontecimientos-tecnologicos-2026-marcaron-ano-avances-escandalos-sorpresas_0_bUpZjFm35B.html",
-      "source": "Clarín Tecnología",
-      "category": "tech",
-      "published": "Mon, 30 Nov 2026 09:01:05 +0000",
-      "summary": "<ul><li>Avances científicos, disputas empresariales y amenazas informáticas dejaron al descubierto las dos caras del progreso.</li><li>Un recorrido por los protagonistas, las sorpresas y las controversias que anticipan el rumbo de los próximos años.</li></ul>"
     },
     {
       "title": "Oracle y AstraZeneca se asocian para impulsar la innovación sanitaria habilitada por inteligencia artificial - ITSitio",
@@ -75,28 +75,36 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQejhQakVBSTBwaU5HcHh2NDRTSDdNZFBabkMwZm5haWYwQ1B4d0xZakxXelBUNlAtSHVOTGxMOUs2SFgzUmROcVBqYUhWN2tuLU9zb0FVRE1Tc0p6N2RzUmZrbVV2NVYyVDExTE9iZnFaMGY2LWVwUUVlWWZqb3JNdGhYZmZGMVJOWXBVbWJfSnBfSlpBc2JGQ2NPcHdjaHdjTnZybmxfcTV3RmVXd3dLbzBCYXd3VDZXRU"
     },
     {
-      "title": "El nuevo liderazgo: Humanos, IA y decisiones reales - Fortuna/Perfil",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWFzUllxRnNJNnBzSEV2TDBOTG80aW9OSFNCMkowMUh3S3RzUGcxcm9ueGhIVnNNN016QVJIN1NHaDhsUjBVTDZRcmlLQUpMMmdFbDR6RGtpU3FMeVVJcUZqc0c0VnBxNTVDV1FpWEZpSmFuRTJNLWxKZVliWVFGSTVNRmhERVI4a2I1NkhraW5DZ2hxTVdubmJ5WUo5Z2Fmb3Bz0gGoAUFVX3lxTFBYYWladjVKTTFSdE9pVnFVZUdwYmpLTUFwUzZuUlE4YkdsWHZscDVjLU50NlU1MW0tcXhGR2J0OEhvQWsyU2lfcHhIaURpNThSeHZjaE0xY1ZqVEJweVhXaFM0WFB6R09ZbVVqbFdNRVJDRVh6dmo2am9JR0R5UXB5dDR2T3VZNWMxZGYzY19MaEFJdUE4emxmY3lkNm9seC1CZmotNmtPRg?oc=5",
+      "title": "La Ciudad incorpora la inteligencia artificial a la currícula obligatoria para que los estudiantes aprendan a usarla de manera crítica y responsable - Buenos Aires Ciudad",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSG9VZjczNkc2ODkxRWR4YnUtdDBVeWtfcEs5alZ1ZHJ6UzI3QmpQQS0wTjRVMmJxeTVzb0QzQmJuVk9iVG83ZUYzQzdzeUlxUUMza3VjNVZVLTVVdnhpYWFGWVp1b2N2ZGpUQy1JYy1uTFM5UFFZODBFR21vWFZuaHR6SW9MS254OWh0YnkwOGxWN3RWY1dwMzMxVHo3WkFPRUI3WWFTdlpvMk1KZUdrX3hYUk1sZ2lSdHNwRHhnc1M?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Mon, 30 Nov 2026 12:16:06 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWFzUllxRnNJNnBzSEV2TDBOTG80aW9OSFNCMkowMUh3S3RzUGcxcm9ueGhIVnNNN016QVJIN1NHaDhsUjBVTDZRcmlLQUpMMmdFbDR6RGtpU3FMeVVJcUZqc0c0VnBxNTVDV1FpWEZpSmFuRTJNLWxKZVliWVFGSTVNRmhERVI4a2I1NkhraW5DZ2hxTVdubmJ5WUo5Z2Fmb3Bz0gGoAUFVX3lxTFBYYWladjVKTTFSdE"
+      "published": "Tue, 18 Aug 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSG9VZjczNkc2ODkxRWR4YnUtdDBVeWtfcEs5alZ1ZHJ6UzI3QmpQQS0wTjRVMmJxeTVzb0QzQmJuVk9iVG83ZUYzQzdzeUlxUUMza3VjNVZVLTVVdnhpYWFGWVp1b2N2ZGpUQy1JYy1uTFM5UFFZODBFR21vWFZuaHR6SW9MS254OWh0YnkwOGxWN3RWY1dwMzMxVHo3WkFPRUI3WWFTdlpvMk1KZUdrX3hYUk1sZ2lSdH"
     },
     {
-      "title": "Totvs impulsa su expansión regional con IA y nube segura - Infosertec",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZmZwQ3NZbjJ4emFJU2tTb2FGZklPbnJLck40ZFNvLWdGQnZ0N3pQWjBDeGxvMzF2cGEtWXFrRjhxQmpFTVVKN1pFSEw0S2hlWFl6aTRhMDZvSlA5clBWU2NZcnZtWHhDbjZhUHFGV2hGZnI3X0ljRXczR2NPaHU4dVdXVWFpa0o4VEZHTzhsQi1OMTdoUE1HbENqVmdWeW8?oc=5",
+      "title": "PLOT: evento de marketing e IA para pymes en Buenos Aires - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODE1V0pYaVM4a2lWZzV3bXdEMWFWdWJmVkhTcXRWcTAyMHZPM1RvSzhlc1dXSXR1Zll1NHltbTk0YXFxRHZFRHMydVJ5eWdJdzQyWUh1ZFlOdGFHb3ZuTlhHRGFEVWJ0SDdfcy1pYzNVZVYwZEUyNl9iNzIyNGRNT2F2c1pWemQ1UEZLWFFHank?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOZmZwQ3NZbjJ4emFJU2tTb2FGZklPbnJLck40ZFNvLWdGQnZ0N3pQWjBDeGxvMzF2cGEtWXFrRjhxQmpFTVVKN1pFSEw0S2hlWFl6aTRhMDZvSlA5clBWU2NZcnZtWHhDbjZhUHFGV2hGZnI3X0ljRXczR2NPaHU4dVdXVWFpa0o4VEZHTzhsQi1OMTdoUE1HbENqVmdWeW8?oc=5\" target=\"_blank\">Totvs impuls"
+      "published": "Thu, 29 Oct 2026 19:09:44 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNODE1V0pYaVM4a2lWZzV3bXdEMWFWdWJmVkhTcXRWcTAyMHZPM1RvSzhlc1dXSXR1Zll1NHltbTk0YXFxRHZFRHMydVJ5eWdJdzQyWUh1ZFlOdGFHb3ZuTlhHRGFEVWJ0SDdfcy1pYzNVZVYwZEUyNl9iNzIyNGRNT2F2c1pWemQ1UEZLWFFHank?oc=5\" target=\"_blank\">PLOT: evento de marketing e IA p"
     },
     {
-      "title": "Premios Tech.La: Hashi y 10 startups argentinas premiadas - El Ecosistema Startup",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmZuZXJBRjU2eTNjMnhRS0lmaWJsY2hyZmYzY1ZpMktIQ1VIMDJHNnpTQ2lscjdzS3A5emVLUVF1WXF1aXdFdnJXVmtheEdESWNwZEx5WVF5Z3g3Q25TdTUyLUs5NXVXX1ZOS01KWVVuM1c1eV9Pel9QZGlVdDF5M1FyYmVSVzdLOUpoN2dNZnI?oc=5",
+      "title": "Impacto en el mundo de las startups tecnológicas argentinas: una empresa que nació en el país se vendió en EEUU por USD 525 millones - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOaW5pOTY2SW1DVjRrSEQ2akdmS1lidFV2d3hsamlteXU2Vkx5WG9fMnhsVXZZRktjTHlNbzhNX3k4VVpXYUd3SkVuZ2t2a3o3T2pPaXVUdDFIb1J5MFp3LVo2bVRVNV9fejNEMlBack40d09oTjZJUFVYdjJkOVB3dnlwSkJRbUVxZkFVbVFJakFKcmdPWFA5ZGY4TnZwcVlaSXFXUDRrZmtrenpfVHNMYkczaF9GRGpvS09jbVdyWFdud3pzZ3lwT3h3NjBwZlUzM1ZycmJ3amFJUEFjWVNPR3V0Rm1xa2x1aTlwYXVnWDVHUm5PNjhYeWhCdzVjcURadFc2ZmNuONIBogJBVV95cUxQNlQ2eHJsNVRjZnFFOXFvTzl0LXcxMlBZRGxkd1ZRVnp5Q1drNkx1QUtUNFVBQWR0ZFRyRjRyYmhwODExYkdqUjlYRF9QS2xGSTctVzRnZkFjTEVPdWlDS0hTQmpBcmZuMFRIQnFfNHJfeWRsb1ppcVMxa0llX3dMNHg0X3BOWUVkemhQREdyUTdrcGtHM0RHWWpPRjEzVXR1QzFSUklmZW5UUlFVSFBjNzB1R01LNzdWd0hlOGNBLUNoaEQzMnZsZE1OSUw3VExDcTFBaUs1TUdxbnpRanctdHY4NUJXdnhJeWNmdkw5RUMzbXRPSzlBTld2YzBxR24tYU9JYnEtWjc0X2hMMm1YRl9pNGtfWFYxWlRrR0lEclNjQQ?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Wed, 02 Dec 2026 04:18:23 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmZuZXJBRjU2eTNjMnhRS0lmaWJsY2hyZmYzY1ZpMktIQ1VIMDJHNnpTQ2lscjdzS3A5emVLUVF1WXF1aXdFdnJXVmtheEdESWNwZEx5WVF5Z3g3Q25TdTUyLUs5NXVXX1ZOS01KWVVuM1c1eV9Pel9QZGlVdDF5M1FyYmVSVzdLOUpoN2dNZnI?oc=5\" target=\"_blank\">Premios Tech.La: Hashi y 10 star"
+      "published": "Wed, 02 Dec 2026 14:35:01 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxOaW5pOTY2SW1DVjRrSEQ2akdmS1lidFV2d3hsamlteXU2Vkx5WG9fMnhsVXZZRktjTHlNbzhNX3k4VVpXYUd3SkVuZ2t2a3o3T2pPaXVUdDFIb1J5MFp3LVo2bVRVNV9fejNEMlBack40d09oTjZJUFVYdjJkOVB3dnlwSkJRbUVxZkFVbVFJakFKcmdPWFA5ZGY4TnZwcVlaSXFXUDRrZmtrenpfVHNMYkczaF9GRGpvS0"
+    },
+    {
+      "title": "Humandroid, Kiri y Clickie: startups cordobesas de 2026 - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdGpwbVZxb01vdDRvSUpYdm9iOFlVLTRHQkdyVXI2N2dIeUhnektyWVFYSURQd09EdDZtWENyZ1otX3VuLVFJc3ZpdFFaRjR2Q2gwQWNUNDRVcUMyVXhXU0FvSjlBeUVwX1RZVXdKT2FpUzY4X3Q1ZTFuRk5XbnBMN3pMR3NXb19KZ2tGXw?oc=5",
+      "source": "Google News",
+      "category": "news",
+      "published": "Wed, 02 Dec 2026 15:51:32 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNdGpwbVZxb01vdDRvSUpYdm9iOFlVLTRHQkdyVXI2N2dIeUhnektyWVFYSURQd09EdDZtWENyZ1otX3VuLVFJc3ZpdFFaRjR2Q2gwQWNUNDRVcUMyVXhXU0FvSjlBeUVwX1RZVXdKT2FpUzY4X3Q1ZTFuRk5XbnBMN3pMR3NXb19KZ2tGXw?oc=5\" target=\"_blank\">Humandroid, Kiri y Clickie: startups "
     },
     {
       "title": "Giraffe Bio: la startup argentina que combina IA y biotecnología para transformar la minería del cobre y fue seleccionada por AWS - ITSitio",
@@ -105,14 +113,6 @@
       "category": "news",
       "published": "Wed, 02 Dec 2026 00:56:06 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxPamthc0VZcG5oRlhXZm9YaU5YVExtVUxKQlhlcWpuYk9CcXpsZkpyN2lYZ3lDN2Z6Z2Z4LTNrQnY2ZGxfOUFKVnNRMkQ2X3VvU3ZlSTFFaDR3SFkyOXRPNS1kb1dkT1ZlX2lWUG9DVGdEaU1VSUdnamU3UE5hUWV3MmM2ZnJBdHNBUXUwWUZma1g1bGkwcHZMRXQzUTE3ZEUwY0ZtejI2UzZjRDBDVUtvUE5GNmdsZlhIZk"
-    },
-    {
-      "title": "El South Summit de Bilbao culmina con éxito y con el protagonismo de startups de Argentina, Chile y Brasil - El Observador",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbzBMVnc5OXZfRnZBbTZ6LWR5TXNTT1ZmTmhsU2V3M1liMUFmc1NPRTM5OXctY1FRRUlTMnpnTnRnTFhMYUlXd2h0MnZnc19DOEJFZi01cmQzSW9nZ3F1Y1FLSmk3QkEtZ0RUUGQwbVhjUVhrU2pSX29ZTHFHQ3ZabXc0eUxNaS1OT1BVa3l6Wkl6QVdaOTdZNVdHQWZBS0ZuZmNzX0FTZE00R2tJU2FNd0dINWVkbG83TzdsNzY5c2g0c0RiSC1ZeDVfTC1VMVBDdlFMeDBNeXY3ak5SdmU4S2hNa2JVNFZNSXVuWdIB8gFBVV95cUxONUwxcDNuVHZSZktJMVJkZUxsTkpNb29qT05JVnVpSy1aakhvTVc0RjAteS1NeDM2d1pQTkF0VjY4ZTNoNWR6SFQtR2ExWkxGLU91YThxMlZPN0dwbnR4V2s5MnNXNXBMai1qMmo4bzdnZjV2VzR3XzNCSWZpZkc2TDZmYXprdmpUdDItYWs2VnVIQ3h3TlVSR011STRxaUpZdWZLMlk5c3o3OUtOOG5Ca080YzlER1EzbFBpWkpjSlFGSHJSV2pVMWhueV9UTEU0UVZUYzZNQnl0Zmd5WEJkLVNZcllKSzV0eWdlNjVZeWpfZw?oc=5",
-      "source": "Google News",
-      "category": "news",
-      "published": "Sun, 29 Nov 2026 12:09:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbzBMVnc5OXZfRnZBbTZ6LWR5TXNTT1ZmTmhsU2V3M1liMUFmc1NPRTM5OXctY1FRRUlTMnpnTnRnTFhMYUlXd2h0MnZnc19DOEJFZi01cmQzSW9nZ3F1Y1FLSmk3QkEtZ0RUUGQwbVhjUVhrU2pSX29ZTHFHQ3ZabXc0eUxNaS1OT1BVa3l6Wkl6QVdaOTdZNVdHQWZBS0ZuZmNzX0FTZE00R2tJU2FNd0dINWVkbG83Tz"
     }
   ],
   "count": 14
