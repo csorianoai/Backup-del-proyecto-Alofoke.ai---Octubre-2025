@@ -3,6 +3,14 @@
   "country": "mx",
   "articles": [
     {
+      "title": "Mientras en EU los data centers consumen 3 veces más agua, en México tienen la tecnología para reducir su uso",
+      "url": "https://expansion.mx/tecnologia/2026/12/03/consumo-agua-data-centers-mexico-eu",
+      "source": "Expansión Tecnología",
+      "category": "tech",
+      "published": "Thu, 03 Dec 2026 21:20:40 GMT",
+      "summary": "El consumo hídrico de los centros de datos en México es innegable, sin embargo, la industria nacional ha implementado mecanismos para que este aspecto represente cada vez menos impacto ambiental."
+    },
+    {
       "title": "Jensen Huang reconoce ante el Senado de EU que chips de Nvidia salieron de contrabando a China",
       "url": "https://expansion.mx/tecnologia/2026/12/03/jensen-huang-reconoce-chips-nvidia-salieron-contrabando",
       "source": "Expansión Tecnología",
@@ -35,12 +43,12 @@
       "summary": "Un análisis de Profeco revela qué hay detrás de Temu, sus aciertos, fallas y las claves para comprar con mayor seguridad."
     },
     {
-      "title": "Spotify revela cómo calcula tu Wrapped y por qué tus canciones más escuchadas no siempre cuentan toda la historia",
-      "url": "https://expansion.mx/tecnologia/2026/12/02/spotify-wrapped-2026-las-reglas-que-se-deben-cumplir",
-      "source": "Expansión Tecnología",
-      "category": "tech",
-      "published": "Wed, 02 Dec 2026 16:18:37 GMT",
-      "summary": "Para que el Wrapped 2026 sea visible es necesario que durante el año se hayan escuchado al menos a cinco artistas diferentes, de lo contrario no se podrá armar."
+      "title": "Manufactura inteligente: 4.8% de plantas en México usa IA - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3Z3RGpDVThGbTQ4OTRUZjBxQjFCaW1GVGtwYng2N0dfcnRXdXMwTmFLei0zS2Nqb21zQ1drYXRLZmRNSUJ0dWRIUUxmMmNQLVJ4STJMRVhtM05rOUtlQlpmX05yR2htNDZfdU1odndSeFRlcU8xVTh2VXRYLVQ3cjFUaWM4b3d2VG5VTHV5Yw?oc=5",
+      "source": "Google News",
+      "category": "news",
+      "published": "Thu, 03 Dec 2026 17:51:32 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3Z3RGpDVThGbTQ4OTRUZjBxQjFCaW1GVGtwYng2N0dfcnRXdXMwTmFLei0zS2Nqb21zQ1drYXRLZmRNSUJ0dWRIUUxmMmNQLVJ4STJMRVhtM05rOUtlQlpmX05yR2htNDZfdU1odndSeFRlcU8xVTh2VXRYLVQ3cjFUaWM4b3d2VG5VTHV5Yw?oc=5\" target=\"_blank\">Manufactura inteligente: 4.8% de "
     },
     {
       "title": "Huawei México capacitará a 50,000 jóvenes para responder al desafío de la Inteligencia Artificial - DPL News",
@@ -51,20 +59,12 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmlDekU3b1VUMmtybXdjSlo4a1QtLUJ3aWtSNl9IMndYdC1ySlpkcFMxd2VKckFkVjQxek1wYnBXa1NrYi1pUFR5akxPQTVLd0hGckVFdDhLaVVUQnhka2paaHJiTjNMRE1TVmNsTGFRZXdBTEo0eGdKMk0zSG9GZmtoaUJzeVZZemsxMjhYVDVfNmV0ZVZaUXFWd2J3Y0RTc0tQX0ViSkFWV2pxaXc2Ynd4dENTTjM4eG"
     },
     {
-      "title": "Manufactura inteligente: 4.8% de plantas en México usa IA - El Ecosistema Startup",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3Z3RGpDVThGbTQ4OTRUZjBxQjFCaW1GVGtwYng2N0dfcnRXdXMwTmFLei0zS2Nqb21zQ1drYXRLZmRNSUJ0dWRIUUxmMmNQLVJ4STJMRVhtM05rOUtlQlpmX05yR2htNDZfdU1odndSeFRlcU8xVTh2VXRYLVQ3cjFUaWM4b3d2VG5VTHV5Yw?oc=5",
+      "title": "Inteligencia Artificial y publicidad en México: una reforma pendiente entre alcances y ambigüedades - Expansión",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNejE1bHFuTU45R0UwZ2t4U095VU5MUEw2U3BhYjJVTG10N2pnNEtNemZhOF92Um1JZTk1Sll4TXJfdVYxVkxJeG5PbE4zZGFGMHVXbGszTDJ3ckhILXZCRE5zR3hzbGtiVERoZGw1T3h2X1dCZG5xWlZEZFNTTWpFMVpRa2FjRzlvT2RZUHpkNVB6ckp0WndjSzAxVlVoaThSaS0xV20ySVpDMU9vSHBZYlIxOXB1bk1wSTVHS1Rza3NhNWlNbHRiRlZlUUZjcDYzbUd6TdIB4gFBVV95cUxPZ01zUXpiRndycVR4cDV4QTZkXzBEbTRfaTFFeG5XR3FZbUdaQVdXLU5VcUdnZExMMHBEd2w0SDNwbjh6dFFDU0xxa3JDZjgxU3pzYmxqbUN4OGZoeEZqTV9KR1NaWGlwSzQ3OXZUM3ZUdkNzMFIzeU5HenJISG5QbWkzQXo5cmh1YzdpNTdDdVF4SGNUQVk5cDc0dlNtSXAzb29INXNoV1puUmcyWGF5ZDJ4ZmxhMXJRMEVSdlZNdWxYaDFiX0J2Z3FaYkhYeGtpcVpKbnRzd0djRFctM1QyWS1B?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Thu, 03 Dec 2026 17:51:32 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3Z3RGpDVThGbTQ4OTRUZjBxQjFCaW1GVGtwYng2N0dfcnRXdXMwTmFLei0zS2Nqb21zQ1drYXRLZmRNSUJ0dWRIUUxmMmNQLVJ4STJMRVhtM05rOUtlQlpmX05yR2htNDZfdU1odndSeFRlcU8xVTh2VXRYLVQ3cjFUaWM4b3d2VG5VTHV5Yw?oc=5\" target=\"_blank\">Manufactura inteligente: 4.8% de "
-    },
-    {
-      "title": "Inteligencia artificial y el derecho a pedir razones - Mexico Social",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4VTA0dmFNVFYxS3lVVmR0Z3RhdEItc3Mzc1kzVnN0UnNPTUtzVWVXNkl4MHctTnV6TlN1WW9mQi1RRkViNUt3M2F5bzdfYWRTdERQQ2VNSDdLak5MMkhMc2tJMWV5UQ?oc=5",
-      "source": "Google News",
-      "category": "news",
-      "published": "Thu, 03 Dec 2026 12:02:05 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4VTA0dmFNVFYxS3lVVmR0Z3RhdEItc3Mzc1kzVnN0UnNPTUtzVWVXNkl4MHctTnV6TlN1WW9mQi1RRkViNUt3M2F5bzdfYWRTdERQQ2VNSDdLak5MMkhMc2tJMWV5UQ?oc=5\" target=\"_blank\">Inteligencia artificial y el derecho a pedir razones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\""
+      "published": "Thu, 03 Dec 2026 12:01:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNejE1bHFuTU45R0UwZ2t4U095VU5MUEw2U3BhYjJVTG10N2pnNEtNemZhOF92Um1JZTk1Sll4TXJfdVYxVkxJeG5PbE4zZGFGMHVXbGszTDJ3ckhILXZCRE5zR3hzbGtiVERoZGw1T3h2X1dCZG5xWlZEZFNTTWpFMVpRa2FjRzlvT2RZUHpkNVB6ckp0WndjSzAxVlVoaThSaS0xV20ySVpDMU9vSHBZYlIxOXB1bk1wST"
     },
     {
       "title": "Fracttal Inside México: IA a medida para mantenimiento - El Ecosistema Startup",
