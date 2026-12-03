@@ -3,6 +3,30 @@
   "country": "mx",
   "articles": [
     {
+      "title": "Jensen Huang reconoce ante el Senado de EU que chips de Nvidia salieron de contrabando a China",
+      "url": "https://expansion.mx/tecnologia/2026/12/03/jensen-huang-reconoce-chips-nvidia-salieron-contrabando",
+      "source": "Expansión Tecnología",
+      "category": "tech",
+      "published": "Thu, 03 Dec 2026 16:07:22 GMT",
+      "summary": "El ejecutivo señaló que la cadena de suministro de chips de Nvidia es “muy complicada” y no pueden controlar cómo se venden a terceros."
+    },
+    {
+      "title": "Lo más escuchado de Spotify en México 2026: Bad Bunny, Fuerza Regida y Mon Laferte lideran las listas",
+      "url": "https://expansion.mx/tecnologia/2026/12/02/mas-escuchado-spotify-mexico-2026-bad-bunny",
+      "source": "Expansión Tecnología",
+      "category": "tech",
+      "published": "Thu, 03 Dec 2026 01:30:10 GMT",
+      "summary": "Bad Bunny fue el artista más escuchado en México en Spotify durante 2026, seguido por Fuerza Regida y Peso Pluma. Conoce la lista completa de canciones y podcasts."
+    },
+    {
+      "title": "Spotify Wrapped 2026 revela tu alma gemela musical del otro lado del mundo y así puedes encontrarla",
+      "url": "https://expansion.mx/tecnologia/2026/12/02/spotify-wrapped-2026-alma-gemela-asi-puedes-encontrarla",
+      "source": "Expansión Tecnología",
+      "category": "tech",
+      "published": "Wed, 02 Dec 2026 23:35:19 GMT",
+      "summary": "Como cada año, la aplicación de música lanzó el resumen anual de tus gustos musicales y en esta ocasión incluye una función que busca a otra persona con preferencias musicales similares a las tuyas."
+    },
+    {
       "title": "Profeco ya lo advirtió, los regalos de Temu son reales pero debes poner atención a un 'pequeño' detalle",
       "url": "https://expansion.mx/tecnologia/2026/12/2/regalos-de-temu-son-reales",
       "source": "Expansión Tecnología",
@@ -19,36 +43,20 @@
       "summary": "Para que el Wrapped 2026 sea visible es necesario que durante el año se hayan escuchado al menos a cinco artistas diferentes, de lo contrario no se podrá armar."
     },
     {
-      "title": "Jensen Huang admite bajo juramento que Nvidia envió chips de IA a China",
-      "url": "https://expansion.mx/tecnologia/2026/12/02/jensen-huang-admite-desvio-chips-nvidia-china",
-      "source": "Expansión Tecnología",
-      "category": "tech",
-      "published": "Wed, 02 Dec 2026 15:55:21 GMT",
-      "summary": "Legisladores que interrogaron al CEO de Nvidia criticaron que, momentos antes de entrar a la audiencia, Huang negó que se desviaran componentes al gigante asiático."
-    },
-    {
-      "title": "Spotify Wrapped 2026 ya está disponible y esta guía rápida te ayudará a encontrarlo en la app",
-      "url": "https://expansion.mx/tecnologia/2026/12/01/spotify-wrapped-2026-como-ver",
-      "source": "Expansión Tecnología",
-      "category": "tech",
-      "published": "Wed, 02 Dec 2026 13:00:42 GMT",
-      "summary": "Descubre cómo ver tu Spotify Wrapped 2026 en la app o navegador y conoce sus nuevas funciones: Audio Twin, tarjetas coleccionables, Intro Track y Time Machine."
-    },
-    {
-      "title": "Amazon desafía a las IA chinas con un modelo abierto que cualquiera puede descargar",
-      "url": "https://expansion.mx/tecnologia/2026/12/01/amazon-ergo-inteligencia-artificial-modelos-chinos",
-      "source": "Expansión Tecnología",
-      "category": "tech",
-      "published": "Tue, 01 Dec 2026 20:37:12 GMT",
-      "summary": "Ergo, el nuevo modelo de la compañía, podrá descargarse, modificarse e integrarse en productos comerciales sin pagar por una licencia. Su apuesta para competir se centra en la velocidad y el costo."
-    },
-    {
       "title": "Huawei México capacitará a 50,000 jóvenes para responder al desafío de la Inteligencia Artificial - DPL News",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmlDekU3b1VUMmtybXdjSlo4a1QtLUJ3aWtSNl9IMndYdC1ySlpkcFMxd2VKckFkVjQxek1wYnBXa1NrYi1pUFR5akxPQTVLd0hGckVFdDhLaVVUQnhka2paaHJiTjNMRE1TVmNsTGFRZXdBTEo0eGdKMk0zSG9GZmtoaUJzeVZZemsxMjhYVDVfNmV0ZVZaUXFWd2J3Y0RTc0tQX0ViSkFWV2pxaXc2Ynd4dENTTjM4eGc?oc=5",
       "source": "Google News",
       "category": "news",
       "published": "Thu, 03 Dec 2026 03:09:38 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmlDekU3b1VUMmtybXdjSlo4a1QtLUJ3aWtSNl9IMndYdC1ySlpkcFMxd2VKckFkVjQxek1wYnBXa1NrYi1pUFR5akxPQTVLd0hGckVFdDhLaVVUQnhka2paaHJiTjNMRE1TVmNsTGFRZXdBTEo0eGdKMk0zSG9GZmtoaUJzeVZZemsxMjhYVDVfNmV0ZVZaUXFWd2J3Y0RTc0tQX0ViSkFWV2pxaXc2Ynd4dENTTjM4eG"
+    },
+    {
+      "title": "Manufactura inteligente: 4.8% de plantas en México usa IA - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3Z3RGpDVThGbTQ4OTRUZjBxQjFCaW1GVGtwYng2N0dfcnRXdXMwTmFLei0zS2Nqb21zQ1drYXRLZmRNSUJ0dWRIUUxmMmNQLVJ4STJMRVhtM05rOUtlQlpmX05yR2htNDZfdU1odndSeFRlcU8xVTh2VXRYLVQ3cjFUaWM4b3d2VG5VTHV5Yw?oc=5",
+      "source": "Google News",
+      "category": "news",
+      "published": "Thu, 03 Dec 2026 17:51:32 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3Z3RGpDVThGbTQ4OTRUZjBxQjFCaW1GVGtwYng2N0dfcnRXdXMwTmFLei0zS2Nqb21zQ1drYXRLZmRNSUJ0dWRIUUxmMmNQLVJ4STJMRVhtM05rOUtlQlpmX05yR2htNDZfdU1odndSeFRlcU8xVTh2VXRYLVQ3cjFUaWM4b3d2VG5VTHV5Yw?oc=5\" target=\"_blank\">Manufactura inteligente: 4.8% de "
     },
     {
       "title": "Inteligencia artificial y el derecho a pedir razones - Mexico Social",
@@ -59,20 +67,12 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4VTA0dmFNVFYxS3lVVmR0Z3RhdEItc3Mzc1kzVnN0UnNPTUtzVWVXNkl4MHctTnV6TlN1WW9mQi1RRkViNUt3M2F5bzdfYWRTdERQQ2VNSDdLak5MMkhMc2tJMWV5UQ?oc=5\" target=\"_blank\">Inteligencia artificial y el derecho a pedir razones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\""
     },
     {
-      "title": "Logística: El objetivo de la inteligencia artificial - Mexico Business News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGd2QTlfcWFEdENYQmtTd2R0a3dlVXR2Wms1dHJlMnFtdGFWZjhkcTdZYWY1eUFsSEVoUkFPWlhBMEN0RGVGSmtlTUhaZkpMU0hiTkF1X1pySFhVbU40a0F2dG9qSFlEZGhZMGtMM2d3SlI2UGZfVUlhSnhiUW45cTlDUmdpRmswM2dXMHU4THlTY1NzcTR3R2gtMFJUMVZTQ2ZNOHhMUEZZTU01cXc?oc=5",
+      "title": "Fracttal Inside México: IA a medida para mantenimiento - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWVZWUhQWmtwcEVRODRnSEk0X1R2eE05cFlLaHZuUFpxaXEtd1U1c3Exa1VSZHJIbWVTeHJsN0RHQzZwellmX2F3T1paMzJTaThMaHBic1NIbnVpNnVvVnByOVNWczVNRXVNMUU3TDV0djZJMnp1NDd4N2ZENno1dkYyMF9tOVZMMC16Tg?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Wed, 02 Dec 2026 20:30:53 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGd2QTlfcWFEdENYQmtTd2R0a3dlVXR2Wms1dHJlMnFtdGFWZjhkcTdZYWY1eUFsSEVoUkFPWlhBMEN0RGVGSmtlTUhaZkpMU0hiTkF1X1pySFhVbU40a0F2dG9qSFlEZGhZMGtMM2d3SlI2UGZfVUlhSnhiUW45cTlDUmdpRmswM2dXMHU4THlTY1NzcTR3R2gtMFJUMVZTQ2ZNOHhMUEZZTU01cXc?oc=5\" target=\""
-    },
-    {
-      "title": "México: 35,6% de empresas con IA ya ajustó contrataciones - El Ecosistema Startup",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU0pIampNRzBtWEo4LUpsMzVDZjlWd3NXR2p1UlBROVZXdDZqVTczMWZFX0c1SmwzelhtV3FKRXJqVFZGRlZTQ0JnTk5faHBROXdLYmlJRmVfWEQ3LXp3d1Ntd3liWW5wcVFnMjJ1ZHllcEJGcnh0VXN3Mk1FUnh4Wm1tMXRhRzJFUWk2Y1N3?oc=5",
-      "source": "Google News",
-      "category": "news",
-      "published": "Mon, 30 Nov 2026 22:51:27 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOU0pIampNRzBtWEo4LUpsMzVDZjlWd3NXR2p1UlBROVZXdDZqVTczMWZFX0c1SmwzelhtV3FKRXJqVFZGRlZTQ0JnTk5faHBROXdLYmlJRmVfWEQ3LXp3d1Ntd3liWW5wcVFnMjJ1ZHllcEJGcnh0VXN3Mk1FUnh4Wm1tMXRhRzJFUWk2Y1N3?oc=5\" target=\"_blank\">México: 35,6% de empresas con IA ya"
+      "published": "Thu, 03 Dec 2026 14:52:20 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWVZWUhQWmtwcEVRODRnSEk0X1R2eE05cFlLaHZuUFpxaXEtd1U1c3Exa1VSZHJIbWVTeHJsN0RHQzZwellmX2F3T1paMzJTaThMaHBic1NIbnVpNnVvVnByOVNWczVNRXVNMUU3TDV0djZJMnp1NDd4N2ZENno1dkYyMF9tOVZMMC16Tg?oc=5\" target=\"_blank\">Fracttal Inside México: IA a medida p"
     },
     {
       "title": "México lidera en América Latina la creación de startups de IA física, según AWS - Funds Society",
@@ -83,36 +83,36 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFh2RGMxTWlqMUl1Rml5SnNEZmVHUVlxRU5pVHh4Qk8yek1aSl9pZW54cXd4SnlHcmIzdkZhWnVLLTFfNHFRbnlGNnhZRlREQVhFNmF0U2hCdU1SX2hRVk41cXMwTk5VdC1KVXFQUW56WFR0NDdjZ1prQ0tKTXVuRW5ncDF6dndLU0wxemhDa1JZWVFRZy1BaVluN2E4Vk93N1duS014VS16NkNLY2drZnh2Mlo0QjVwN3"
     },
     {
-      "title": "Esta startup mexicana levantó 12 millones de dólares para que la IA trabaje dentro de grandes empresas - Emprendedor | El medio líder de Emprendimiento y Negocios",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVhBNWR5UTgyQi1fNnlFYmNROGVUNXRhVGpDUTctSFZRbWNhakp5NlRkNDNvM0dEWFJCSU5zV0JFcE5JRGpMaDhUY0xuSV9PUG56S01hX2IwT2FHTk1BNkpqMlIzczlBeEppRUQxcjI2RnlveFVMX3BaNGk3NkdURWRqejdpQUtQT0VkWk02V2h3ejFNTzhObmxFZ9IBoAFBVV95cUxPX0ljek5iRTk0YTFwZHV0eXJsYVZPYl8xalN1emUxQjFoeEZMLU5HdnlNM05UbW85dzVCQlctSzRUN0hkdFdkeFJ4TUZuY2dia0Nyd2YxQXBwMXVKdUZ5VkNSaTlxTzJGaEZSSm04X3FiNlIyVHZmUkJGd2RKZ2V3V05WeUlROVgwak5haU5MQUlienhWNXdWUEtZUld2T2Rw?oc=5",
+      "title": "Soko: la startup de IA que ya indexa 27 mil lugares en CDMX - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORV9OTTFNTXZSendsQXVpRERPYmlnWVV0ejZwdG9kenVFMHcxbXAyV1NESGxuVHlUY2xHd2I2anJBazdpRnlKeGotTDJrelcxbU9uWHY5Tnk3WnlYS05rVTJ2cG5mU2RqMjBXa185dXRNdmt5eVlBQlVieHRZdFlydDZoeGF0cC1hcFh0TVVuaDZTZjQ?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVhBNWR5UTgyQi1fNnlFYmNROGVUNXRhVGpDUTctSFZRbWNhakp5NlRkNDNvM0dEWFJCSU5zV0JFcE5JRGpMaDhUY0xuSV9PUG56S01hX2IwT2FHTk1BNkpqMlIzczlBeEppRUQxcjI2RnlveFVMX3BaNGk3NkdURWRqejdpQUtQT0VkWk02V2h3ejFNTzhObmxFZ9IBoAFBVV95cUxPX0ljek5iRTk0YTFwZHV0eXJsYV"
+      "published": "Thu, 26 Nov 2026 19:33:47 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxORV9OTTFNTXZSendsQXVpRERPYmlnWVV0ejZwdG9kenVFMHcxbXAyV1NESGxuVHlUY2xHd2I2anJBazdpRnlKeGotTDJrelcxbU9uWHY5Tnk3WnlYS05rVTJ2cG5mU2RqMjBXa185dXRNdmt5eVlBQlVieHRZdFlydDZoeGF0cC1hcFh0TVVuaDZTZjQ?oc=5\" target=\"_blank\">Soko: la startup de IA que y"
     },
     {
-      "title": "Tecnológico de Monterrey y UNESCO agrupan discusión nacional sobre - UNESCO",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPblNNc08xRmNVMlQ5WmJTaHRBb0U2UjF0aXpxTjA2MTRYM0pFWURDMGlHTVIteFlMaTh6dFlzemE5SGVMVUZQTk1xWnVkZDdhd0pnR1JUVlo4SDU2RFNLRXZQY3dVMTJvQzdiNWRYREVQMGlrYVp2Q3NOZUdQaXdXdmx3dTE4b1NyQWNGenU2LXZ3dkM5T2pGb21qNERNcndpMzVFRmJBNUhmc05TQzhCZE9vU3EzMkpVMUJnZzhodDdHY2MyMU1RQzBBTElyRXJr?oc=5",
+      "title": "Reúne Monterrey a líderes tecnológicos en foro “MTY Tech Forum 2026” para analizar el futuro de la IA - Gobierno de Monterrey",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSGFzRmFFMHJUTlU2WDNLNGRIVU8yUXk3eE1ERFNqWHlFV1FfQUsxWmgyRVF3UXdLYUdXUm1jTURELUNGRUVwQTJVdHNLaEJSY2ZVTEV3bWo0RGJMSWYyOVdoVFpwTnJ3MDhJVUJVYWRTWGpKWFd0SjgwbkExMDRkSGRqdjVtMmwtWGd2bmpUZVM3YkYwaXZDNUl5eXotZjdHcTNRMU9Ga2Vlb0s0VnpQd1AxMHlDSkc1UkY0bldFb1VONXd3WkM0aXlGMTBXLV8yYTdiWDBLZTByYWYwRkhSaFo5OXNmVDVN?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Tue, 26 Aug 2025 00:35:50 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPblNNc08xRmNVMlQ5WmJTaHRBb0U2UjF0aXpxTjA2MTRYM0pFWURDMGlHTVIteFlMaTh6dFlzemE5SGVMVUZQTk1xWnVkZDdhd0pnR1JUVlo4SDU2RFNLRXZQY3dVMTJvQzdiNWRYREVQMGlrYVp2Q3NOZUdQaXdXdmx3dTE4b1NyQWNGenU2LXZ3dkM5T2pGb21qNERNcndpMzVFRmJBNUhmc05TQzhCZE9vU3EzMkpVMU"
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSGFzRmFFMHJUTlU2WDNLNGRIVU8yUXk3eE1ERFNqWHlFV1FfQUsxWmgyRVF3UXdLYUdXUm1jTURELUNGRUVwQTJVdHNLaEJSY2ZVTEV3bWo0RGJMSWYyOVdoVFpwTnJ3MDhJVUJVYWRTWGpKWFd0SjgwbkExMDRkSGRqdjVtMmwtWGd2bmpUZVM3YkYwaXZDNUl5eXotZjdHcTNRMU9Ga2Vlb0s0VnpQd1AxMHlDSkc1Uk"
     },
     {
-      "title": "América Latina encabeza el uso de la IA en la educación superior - TecScience",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSXJVUDBTSjlWNDNVTmk2d25MY1NsamdFRFlJMTRyTWd6UVR2RWpQdDN1MnpJd1JlX1RwLWNEWnE1QmtfM0tTZ1BkLUV6Ty1EWDdXcUtIUWtFQkpsQUI0UEVyZWhxeW5sNGxsQlJPQzJDeDAwQkVMQ21rbndCaURUeVFweUJkUlJlaUJv?oc=5",
+      "title": "Monterrey reúne líderes tecnológicos en foro “MTY Tech Forum 2026” para analizar el futuro de la IA - sdpnoticias",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQenR2TFNQSTE4b2xlR0tvUTRhLWp5ZTh0cHd5b3RyOTRiZ1NEcFlBaXpEOGN3YXRLU3NWdTU5dUZpWXhRWWdXdkI5RnNwQXYzRGF6S19fWURCU3Q1WkJLX1RyTjBHVjJkSzZsX1ZldVkwUXdodUROUTJUSlZQNTJZeUpPWHE3RHdLbWVwTHZBWjhYUDdoM3NWMlZzN0luNWpHalNfYno3a2QwSzZiWkk3cm4wYXlRWm5jYnFteDVZeHBJWHZWd1llc21JanRTX3BYbUNLSDZXbEllMllFS1E?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Fri, 06 Feb 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSXJVUDBTSjlWNDNVTmk2d25MY1NsamdFRFlJMTRyTWd6UVR2RWpQdDN1MnpJd1JlX1RwLWNEWnE1QmtfM0tTZ1BkLUV6Ty1EWDdXcUtIUWtFQkpsQUI0UEVyZWhxeW5sNGxsQlJPQzJDeDAwQkVMQ21rbndCaURUeVFweUJkUlJlaUJv?oc=5\" target=\"_blank\">América Latina encabeza el uso de la IA"
+      "published": "Wed, 18 Nov 2026 18:36:05 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQenR2TFNQSTE4b2xlR0tvUTRhLWp5ZTh0cHd5b3RyOTRiZ1NEcFlBaXpEOGN3YXRLU3NWdTU5dUZpWXhRWWdXdkI5RnNwQXYzRGF6S19fWURCU3Q1WkJLX1RyTjBHVjJkSzZsX1ZldVkwUXdodUROUTJUSlZQNTJZeUpPWHE3RHdLbWVwTHZBWjhYUDdoM3NWMlZzN0luNWpHalNfYno3a2QwSzZiWkk3cm4wYXlRWm5jYn"
     },
     {
-      "title": "El MIT y la inteligencia artificial en la educación: “Nuestras primeras conjeturas sobre la tecnología suelen ser erróneas” - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRldhT2lLT1RvZE9BQWNrTHVIZUtCOS1KUDFqVlhsdHJEVXlYNzdoZ2N3aWNzZlMtN3NTcTlpTEdHdkNTQVl2UDRiQTBIOFFycWl1UkhPNmNsYklscC1YczYzdmhVM0YwOGFXUi14X1BOaURwUl9NQzA0aWszc09ET0VWbXA0dkp3dnI4dzFOMnB3WEhXemxia052cHoweEtHczUwM0NpcERob1dza2x3NjlDcThYdGtYemJoTHFjM1lPV3ZNV05abzdiUldyYVlna19GNUJwcEt3bFR4QjBDd1B2Y1M2ZzBNcWlsRnAyZFJmYVRRMTdnWXVB0gGUAkFVX3lxTE56aU51SGRaTjhFNmlkQUx5UUVFTmhEZnNyLW1UbUxXMVVpZUQ4cEZ5QnhldkRsTzNlYlRSQTB3dlE4ZjdHbi1oaGlIbnZ2eUlLY2xLUXBVdWZ3Mm4xUmpScjRZdGppLXMtOXROdEQ4NVp6Q25EMkRBZTFOODBaMTkyYWt4TUNQQW9QOGp1WjFwMlF5VVNEWGI3X0tNMFNmWnhNc1JqWEJVLVlxUmlRSldNRW1CTzdUTnA5eVBrMFBuWkhVcWY3MFhGWWtyTVlzZWp2am5zUnBwN3BDd1pqSVBFRWlEV202MUZqa3VyajFzbk9DQ3FZa1pDWjkwemJPNUNEUHJ2Um0xVWVESjlyOGJDc2tVZA?oc=5",
+      "title": "3 exolímpicos de la Espol ganaron oro en la competencia de programación ICPC sin IA - El Comercio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEliNEIwVmFfTUZidlpxWVZKWVBVYnRoRGxDNGY2dHgzQ3JnRlRBLUMwaW9Wc0Y1OXR1dzNvcFpvbjhrcG1IZW1iU3d5WkRZbHY0dF9hNC14VG1Sbjl5UmdWOHNqYTUydmoyUndITVNjYVd3ZW1NUnpvVTRqQUZUWHh6alRwVGZQR1lrbUp6cUFEZlJsU21oZjVvOGVUcmZCVlhVT1prN2M3dw?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Fri, 30 Jan 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRldhT2lLT1RvZE9BQWNrTHVIZUtCOS1KUDFqVlhsdHJEVXlYNzdoZ2N3aWNzZlMtN3NTcTlpTEdHdkNTQVl2UDRiQTBIOFFycWl1UkhPNmNsYklscC1YczYzdmhVM0YwOGFXUi14X1BOaURwUl9NQzA0aWszc09ET0VWbXA0dkp3dnI4dzFOMnB3WEhXemxia052cHoweEtHczUwM0NpcERob1dza2x3NjlDcThYdGtYem"
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEliNEIwVmFfTUZidlpxWVZKWVBVYnRoRGxDNGY2dHgzQ3JnRlRBLUMwaW9Wc0Y1OXR1dzNvcFpvbjhrcG1IZW1iU3d5WkRZbHY0dF9hNC14VG1Sbjl5UmdWOHNqYTUydmoyUndITVNjYVd3ZW1NUnpvVTRqQUZUWHh6alRwVGZQR1lrbUp6cUFEZlJsU21oZjVvOGVUcmZCVlhVT1prN2M3dw?oc=5\" target=\"_blan"
     }
   ],
   "count": 14

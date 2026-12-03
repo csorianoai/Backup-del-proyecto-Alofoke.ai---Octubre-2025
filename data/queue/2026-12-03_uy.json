@@ -3,14 +3,6 @@
   "country": "uy",
   "articles": [
     {
-      "title": "Más allá de bajar costos: cómo la inteligencia artificial está rediseñando el negocio de la publicidad y el marketing - Forbes Argentina",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZHVWazFOQ1Vob0NCUnVEVGJWdmR2U0QwS3Jjcld3blhERXIzSjk4YmR5T3FsZDA0QXI1ODV4V3oyUTFFd3hpMnhwa2tvUk5WNndPWjI1U250RHBxY2RJX1h5eXoxNHdEMGVQUXMwTFFIM2syT0RCZlNRckJPTlJTVnBqbzhkaDNhdGppS3hNRW1LS1lYaGYxSjMzLUp3VFA0LW5KeUNLZjFRcnp0dzVScENDNkdYOUxNWmpndUFhbzdXM09WaFlBN3lrLU0yeFNhRDdzZmpKYmFuZ2pTZ3JJ0gHkAUFVX3lxTE8zT1g3UHhZUUR4YlhOMmwyVGZpb2YteTk2SVpqRlM5MnVUTjVQU1JjUzBMdnZVVjZrYmpMX0t0Vy0xcTlqV3UwczJuQzBDVTI2WXBGNU41VkJMYVhROW9wazljVnNaZVFsS3MzalEzQ2hKWm1Yd2h3emlnV2NfU2VrVG9DS3Fzb0NWcWVwd0xYSE12cm56MmZ3dExJUFY2RU9QOUdoczROR3dUdG5RTlJoSW02a3hVb2lvRjdxRE1hSkFkVm0ydm9zVXdRaFZ2TEQzaTZCVFA0S0tNSXl1V0lpeW53Qw?oc=5",
-      "source": "Google News",
-      "category": "news",
-      "published": "Thu, 03 Dec 2026 10:26:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZHVWazFOQ1Vob0NCUnVEVGJWdmR2U0QwS3Jjcld3blhERXIzSjk4YmR5T3FsZDA0QXI1ODV4V3oyUTFFd3hpMnhwa2tvUk5WNndPWjI1U250RHBxY2RJX1h5eXoxNHdEMGVQUXMwTFFIM2syT0RCZlNRckJPTlJTVnBqbzhkaDNhdGppS3hNRW1LS1lYaGYxSjMzLUp3VFA0LW5KeUNLZjFRcnp0dzVScENDNkdYOUxNWm"
-    },
-    {
       "title": "Uruguay impulsa un programa integral de formación en ética de la inteligencia artificial - UNESCO",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaDQ4VUxlQl9GcC1DRHFtSDIwWVl4cklzek12cnY3NHFtNXcyeGN4eVFHVkhVUHlnalRpVy0wVURFWWFSZkhxS1VuX3dMNFhnaVJndjZ4RHBuS1RYT1VFNTRzZ1VtS3J4TU9CR3lZTFVQRV8tY0JNbWl4dnUwanBFemVMbjJLdXJyRTFEaWZMRkhGc2picE1JWEpUTHo2c3hCcjRLUVZxRTNUSVkyRUhoZEZ2ZFFsV2xXbk9BQWRoLTA?oc=5",
       "source": "Google News",
@@ -25,6 +17,14 @@
       "category": "news",
       "published": "Wed, 02 Sep 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBFTTdYei1xOEkybUpwMVZnY0xCVXdsMXVSaVUyLTRSbERQbm1ibjQwRFo1R1lsZXJ0anZQd1c2eHUzcmw0QWcwQWs1VzRPRHJvd2lBUzVKMXhnYlVLSFloNmlDeXVrUHdHRzY3U0hZRnRnb29jWDg2MjJ0OThWQVk?oc=5\" target=\"_blank\">Uruguay prepara integración de inteligencia artificial e"
+    },
+    {
+      "title": "Uruguay evalúa su preparación institucional para integrar la inteligencia artificial en la salud pública - Pan American Health Organization (PAHO)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlUtSHRLcFZ2bHBfR1JQeWo5TDJ1T3VNbFEzdTdDbHgzaEpoRnZ6aDMyQU5ocDVyTlJTaUtkNE1LMnJZZ0dJOHFMN1FIQzk0MVpldVVpWGpWRWtCeUFtUnVkX2JGMXBxOHlfVFhjREpHeTFTLTN5cm1xcUU3UkFWTE9BVXBlcF9acmpkd254dm9FbVMxbTRJT3E1VklCMUM1bW1PVy1VemI1cWsybjE2TlQ1MA?oc=5",
+      "source": "Google News",
+      "category": "news",
+      "published": "Mon, 31 Aug 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlUtSHRLcFZ2bHBfR1JQeWo5TDJ1T3VNbFEzdTdDbHgzaEpoRnZ6aDMyQU5ocDVyTlJTaUtkNE1LMnJZZ0dJOHFMN1FIQzk0MVpldVVpWGpWRWtCeUFtUnVkX2JGMXBxOHlfVFhjREpHeTFTLTN5cm1xcUU3UkFWTE9BVXBlcF9acmpkd254dm9FbVMxbTRJT3E1VklCMUM1bW1PVy1VemI1cWsybjE2TlQ1MA?oc=5\" t"
     },
     {
       "title": "Opinión | Innovación y tecnología: construir hoy las telecomunicaciones del futuro - Montevideo Portal",
@@ -43,12 +43,12 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNTlNKYlhlMGdvYWQ4cWpub2VIZ0FxRF82cVBQOU5yRnQySVF6TDE0OFhwa0t5dFE1MldqUWc1UkVXeW9TM20xeUNWWWRZNHNPOUIxcGVDZ0w0cmNsNlBJS3NDeGRmb3VuLWlfajhlSjRFZzNXdHBfVGpzQnkzQkw3dVhZeFhOdWlDajUyTWNINTg3bjljeElTamI4UzJQUHl6VmFBNQ?oc=5\" target=\"_blank\">MVD L"
     },
     {
-      "title": "Mario Pergolini en Montevideo: su mirada sobre la inteligencia artificial y el presente de \"Otro día perdido\" - Telenoche",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUDBkbG53MTVXZTJ5QkpPamk2TWY5Ty1kLVhHT3NzVWswRzFSWTVWSi13enZTLS1DLVdmc3VWaU5zVXppUVVKUjY3VnVFZllvM2xsTFNWZk9TUUgtbTdtVmxvc3ktZEUwUHRFQi16X1ByMFpMLWlBZ0ZqSEJtNkhEZGdrUkZkRlRiN3c5X1BtT0x0ZVJMUzluMnl0NnZaRHdkd0F6NFdXUlVfYU9DZXVSb01wdlVTVFRGQk5fMjNMZGVnbEpmc1FQam5waF9BeHRMVjk4RkoxeE9wQUM5ZEHSAeMBQVVfeXFMTnpwODhNZnNXME9femdER2lCRHQ1bmhvdGMxNHdLYVhsNFZTSGNfR2NQZUNHNVMwSnJ5RUlKbjZ1RHlzYTBlZTFWN1RNZUh2ck9hQmE4YjhVT2Fma3FaUE9kZHE3b3pqcV91dVpOOUhXUXhFbzJlcHZEUzgtckEwdm1Sa3pPRlVuNllEbVhxNkI1c2tOSFh0NjB5VjExN2kzV1R3UmZuRm9pNGNjM0czV3R4My10MnQySlItNmxESlVoSE5fT1haR3N4UHVTd3VQWXJqNXB5N1dDdmZLc1d2UzZUZGc?oc=5",
+      "title": "La tecnología robótica permite detectar y resolver un histórico problema cloacal en calle Montevideo - gualeguaychu.gov.ar",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMjRIUjVkOVpOWk5tV052WXJZUzBtZnFuMTZvRUZoOTI2bTJIdV9xU2s1MHRIY1Y2bmtFTGQzcEdFSFlPQXJ1c0VBdnNIV2Y4dERsbnlMRGVMVklscWd0XzlOZHY3eVpFaVAwYWFwVm1NRnR3QU1IX2lndV9TZWlablBGSEV0RVR4alM5NmpDX3FtdnNoYmxNR0pqYkF1cjVzcS1hTklMMWVwME5MQmluUHNObGpLUXFxSVIySGEyT1VvTnpIbTJnVzhzYWZEV0ljOHRTbzk5bDZndw?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUDBkbG53MTVXZTJ5QkpPamk2TWY5Ty1kLVhHT3NzVWswRzFSWTVWSi13enZTLS1DLVdmc3VWaU5zVXppUVVKUjY3VnVFZllvM2xsTFNWZk9TUUgtbTdtVmxvc3ktZEUwUHRFQi16X1ByMFpMLWlBZ0ZqSEJtNkhEZGdrUkZkRlRiN3c5X1BtT0x0ZVJMUzluMnl0NnZaRHdkd0F6NFdXUlVfYU9DZXVSb01wdlVTVFRGQk"
+      "published": "Fri, 22 May 2026 11:04:21 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMjRIUjVkOVpOWk5tV052WXJZUzBtZnFuMTZvRUZoOTI2bTJIdV9xU2s1MHRIY1Y2bmtFTGQzcEdFSFlPQXJ1c0VBdnNIV2Y4dERsbnlMRGVMVklscWd0XzlOZHY3eVpFaVAwYWFwVm1NRnR3QU1IX2lndV9TZWlablBGSEV0RVR4alM5NmpDX3FtdnNoYmxNR0pqYkF1cjVzcS1hTklMMWVwME5MQmluUHNObGpLUXFxSV"
     },
     {
       "title": "Itaú y BTG Pactual apuestan por startups en Uruguay - El Ecosistema Startup",

@@ -1,18 +1,10 @@
 {
   "date": "2026-12-03",
-  "published_at": "2026-12-03T14:12:40.045114",
+  "published_at": "2026-12-03T18:15:11.703826",
   "total_articles": 0,
   "countries_updated": [
     {
-      "country": "do",
-      "count": 0
-    },
-    {
-      "country": "cl",
-      "count": 0
-    },
-    {
-      "country": "pa",
+      "country": "es",
       "count": 0
     },
     {
@@ -24,19 +16,27 @@
       "count": 0
     },
     {
+      "country": "uy",
+      "count": 0
+    },
+    {
       "country": "ar",
       "count": 0
     },
     {
+      "country": "pa",
+      "count": 0
+    },
+    {
+      "country": "do",
+      "count": 0
+    },
+    {
+      "country": "cl",
+      "count": 0
+    },
+    {
       "country": "mx",
-      "count": 0
-    },
-    {
-      "country": "es",
-      "count": 0
-    },
-    {
-      "country": "uy",
       "count": 0
     }
   ]
