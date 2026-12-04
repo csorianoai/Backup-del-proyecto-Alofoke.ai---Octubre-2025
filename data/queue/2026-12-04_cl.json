@@ -3,6 +3,14 @@
   "country": "cl",
   "articles": [
     {
+      "title": "Qué es la sumisión química y qué efectos provoca: una de las hipótesis tras el caso de los estudiantes UC",
+      "url": "https://www.latercera.com/tendencias/noticia/que-es-la-sumision-quimica-y-que-efectos-provoca-una-de-las-hipotesis-tras-el-caso-de-los-estudiantes-uc/",
+      "source": "La Tercera Tecnología",
+      "category": "tech",
+      "published": "Fri, 04 Dec 2026 19:00:00 +0000",
+      "summary": "Un doctor en Farmacología explica qué sustancias están involucradas en este fenómeno, cómo reconocer sus efectos y qué medidas tomar para prevenirlo."
+    },
+    {
       "title": "“Nos están robando el cielo”: astrónomo chileno advierte sobre los peligros para Chile de los satélites de Elon Musk",
       "url": "https://www.latercera.com/tendencias/noticia/nos-estan-robando-el-cielo-astronomo-chileno-advierte-sobre-los-peligros-para-chile-de-los-satelites-de-elon-musk/",
       "source": "La Tercera Tecnología",
@@ -35,12 +43,28 @@
       "summary": "Una iniciativa impulsada por Claro empresas y el Centro de Innovación UC permitió conocer, en una feria tecnológica, cuatro desarrollos chilenos que buscan modernizar la atención sanitaria del país."
     },
     {
-      "title": "Chubascos y tormentas eléctricas en la Región Metropolitana: este día cambiará el tiempo",
-      "url": "https://www.latercera.com/tendencias/noticia/chubascos-y-tormentas-electricas-en-la-region-metropolitana-este-dia-cambiara-el-tiempo/",
-      "source": "La Tercera Tecnología",
-      "category": "tech",
-      "published": "Thu, 03 Dec 2026 09:03:00 +0000",
-      "summary": "Tras varios días de temperaturas sobre los 30 °C, la Región Metropolitana tendrá un cambio en las condiciones del tiempo. Revisa cuándo y qué zonas podrían recibir precipitaciones."
+      "title": "¿Están las universidades preparadas para la era de la inteligencia - UNESCO",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWks4UjE2ekFGQkxlNkxlbnBabmhZdlpzVFRRSHUzcUpHR1RYdzZjUkxMWkJocVBDd3pEUDI1ODBZWnBIWGFJcFRTUjFWUjlZemQ1SUhoZW5McDV3RHByLVB2YlVaY1BLeENrSjdTTnBxbG04MGsxdmFveDc5cEJpTDdxYm01TU4zc0dFNkh0cGE1WWI0am5lVlRfNFYyOGpOLVlrUWFlUE9PbGYzdXZMVG50TDRLcllSenVEVnp6OGttV2x0M3U3LUdXTy1ySjA?oc=5",
+      "source": "Google News",
+      "category": "news",
+      "published": "Thu, 03 Dec 2026 19:49:24 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQWks4UjE2ekFGQkxlNkxlbnBabmhZdlpzVFRRSHUzcUpHR1RYdzZjUkxMWkJocVBDd3pEUDI1ODBZWnBIWGFJcFRTUjFWUjlZemQ1SUhoZW5McDV3RHByLVB2YlVaY1BLeENrSjdTTnBxbG04MGsxdmFveDc5cEJpTDdxYm01TU4zc0dFNkh0cGE1WWI0am5lVlRfNFYyOGpOLVlrUWFlUE9PbGYzdXZMVG50TDRLcllSen"
+    },
+    {
+      "title": "ChatGPT amplía el acceso a Dots en Chile: cómo funcionan los agentes de IA que realizan tareas por los usuarios - ITSitio",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdWdSVjJsaDNiRzVYU2g0bHZyZnI0ZU10NkVNWlRUUzZkVmU0QVRsUUZCc2VQQ2s3aDVtYldaQmZ6akdkTm9XQ0UxRktBRVVfUVBTWTNobHBUYVFLa0tJMDI5TG9jajV6UlZ2ZzRUUkprdFNTV0IwU3NjNHlLblpRSjRVZjFGNWJ2Mlo4UG5udm1oTS1hbzdRcU1rM2JaMU0teXczc1JkbnFLV0dFUmRrRFJnT3c4anZNaVVtaW9NODlFNkJFWF9wVm0zQWFMZXA2Z28zZWFFMEp3RkJJZENGdXpxaU5zU0VQYUJiNlNielFwdmtx?oc=5",
+      "source": "Google News",
+      "category": "news",
+      "published": "Fri, 04 Dec 2026 18:21:47 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdWdSVjJsaDNiRzVYU2g0bHZyZnI0ZU10NkVNWlRUUzZkVmU0QVRsUUZCc2VQQ2s3aDVtYldaQmZ6akdkTm9XQ0UxRktBRVVfUVBTWTNobHBUYVFLa0tJMDI5TG9jajV6UlZ2ZzRUUkprdFNTV0IwU3NjNHlLblpRSjRVZjFGNWJ2Mlo4UG5udm1oTS1hbzdRcU1rM2JaMU0teXczc1JkbnFLV0dFUmRrRFJnT3c4anZNaV"
+    },
+    {
+      "title": "“IA+”: UChileTV estrena serie que aborda cómo la inteligencia artificial está transformando la sociedad - Universidad de Chile",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZucmdVMTJ1NG4zYVFMR00wNDZPNlM4ZVZWTEQ0UVFBOFd2RWZwZW1xQmJUaVQycUJGeW5BNDhGcW9yMGc3S01YYzExMG9uN2RQLXJVSXp1NGZLTHl1OWVaV0dkdEFaMm9jNVF4S0dLMnZhNGl2cWRXLUVjV1NsOGpWVXRYcXdHcllTRGhhQzN0VWw1T0c0eHFHMmphdw?oc=5",
+      "source": "Google News",
+      "category": "news",
+      "published": "Fri, 04 Dec 2026 16:30:11 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZucmdVMTJ1NG4zYVFMR00wNDZPNlM4ZVZWTEQ0UVFBOFd2RWZwZW1xQmJUaVQycUJGeW5BNDhGcW9yMGc3S01YYzExMG9uN2RQLXJVSXp1NGZLTHl1OWVaV0dkdEFaMm9jNVF4S0dLMnZhNGl2cWRXLUVjV1NsOGpWVXRYcXdHcllTRGhhQzN0VWw1T0c0eHFHMmphdw?oc=5\" target=\"_blank\">“IA+”: UChile"
     },
     {
       "title": "Por qué la IA vuelve más valiosa la asesoría humana, según Santiago Queirolo (DAVINCI) - Funds Society",
@@ -67,12 +91,12 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVkZodlpHamJuZjRJcV9LQUtUbFZFd0NxZGVpOUNDSHdMVWNMTWp4bGNkcnhRY29PcTFlSFllZjVXaWppdXQ0c3lyVTdjcnBKSDJ2M2FmMXE2Qi1HYjR1V0d3S2tBRVpBVFpURUtYZHZDOHpCWU1hNkFyRVRiNTNwN015NUt3UktIZlRrdlR6UjZYT05DbklsMTRzYklXUXBYemNFdmZqRGl2NWxlVnA4QVVEUkhUTVFfaV"
     },
     {
-      "title": "Conecta Maule: startups y empresas cruzan desafíos en Talca - El Ecosistema Startup",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZGZwdXZfVFJQUi1OYndkVVJlOHpON2llU3EyeXlmbEZDbGhCSlVDSzBRd3g0OThQOVlVWHo5N2hDMlB3VU5XMzR6cmdIc3NoSUJHVlpwRHUzcnZDU1c3bGRZX1dYVmE0dXdiUHhSX0Fmd283SW5IWWZCbERRSXdaXy11dzcwNjVhLXc0bVFuMmc3dk0?oc=5",
+      "title": "Startup Studio Maule: ciencia y empresa se conectan - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWHpFWjR6SHQzZGtYN0VjNzd5cWFRdTRON2ZrdTJ3U1ZfTFFrZEZWdU82WU5oTVpWMDVKd2hPRzRzTC1ldWlZMzJKeGNPYkZ3Vmo5eE9PdU83b0tUR0RFdUIyTm9yeVU4bS1qTnNTY0JTMEx1enJHQy1LSWVGNDZpS3JFX1M1NUdS?oc=5",
       "source": "Google News",
       "category": "news",
-      "published": "Fri, 04 Dec 2026 14:48:29 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPZGZwdXZfVFJQUi1OYndkVVJlOHpON2llU3EyeXlmbEZDbGhCSlVDSzBRd3g0OThQOVlVWHo5N2hDMlB3VU5XMzR6cmdIc3NoSUJHVlpwRHUzcnZDU1c3bGRZX1dYVmE0dXdiUHhSX0Fmd283SW5IWWZCbERRSXdaXy11dzcwNjVhLXc0bVFuMmc3dk0?oc=5\" target=\"_blank\">Conecta Maule: startups y em"
+      "published": "Fri, 04 Dec 2026 17:54:35 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWHpFWjR6SHQzZGtYN0VjNzd5cWFRdTRON2ZrdTJ3U1ZfTFFrZEZWdU82WU5oTVpWMDVKd2hPRzRzTC1ldWlZMzJKeGNPYkZ3Vmo5eE9PdU83b0tUR0RFdUIyTm9yeVU4bS1qTnNTY0JTMEx1enJHQy1LSWVGNDZpS3JFX1M1NUdS?oc=5\" target=\"_blank\">Startup Studio Maule: ciencia y empresa se "
     },
     {
       "title": "BHP Ventures instala oficina en Chile para invertir en startups de tecnología minera - Revista Nueva Minería",
@@ -89,30 +113,6 @@
       "category": "news",
       "published": "Wed, 11 Nov 2026 08:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gJBVV95cUxPb2hTOTRvOXlrak95UFRjMEZXTllwR2RNNFB0Nk52Um0xMmJtWFg3dGF3NnRSWjZkakFpeUl3VjUyS082S0JUSGxGNTBBWjZnMGdNYlJKSjJ3dkI3eVFxRUJ0bkhNUjQtMS1mTUNkTFhSOHhNMzRLMTcxSW9MQnFvY1ExYkIyNTJreHhWRVd4SmpSLUtGLThOWFEzSDlDQTJNZ2lxUWJ1RWJBMU1xZXIzSXFlWTNTbFppNn"
-    },
-    {
-      "title": "Innovación educativa y TIC en educación en América Latina y el Caribe - UNESCO",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TVi0wd1lvQTdLa1A0c1N0MHU2aGxoVGRvMWprem5VM3k0ZzNlRlNjbUJ4R1NQRkJNZGlvMjZwLXpkOE9lSEhRQk5LVWI1cWx3SzlPd0VSOWlsMkRf?oc=5",
-      "source": "Google News",
-      "category": "news",
-      "published": "Wed, 18 Feb 2026 18:52:12 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TVi0wd1lvQTdLa1A0c1N0MHU2aGxoVGRvMWprem5VM3k0ZzNlRlNjbUJ4R1NQRkJNZGlvMjZwLXpkOE9lSEhRQk5LVWI1cWx3SzlPd0VSOWlsMkRf?oc=5\" target=\"_blank\">Innovación educativa y TIC en educación en América Latina y el Caribe</a>&nbsp;&nbsp;<font color=\"#6f6f"
-    },
-    {
-      "title": "Movistar Empresas fortalece su propuesta tecnológica y amplía sus capacidades para acompañar a las empresas en Chile - DPL News",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbVh1RzE0N2Y0Sms2dm90QlFFLW5na3dpd1llQ01jVklReGpZYzBIeFUxYjBSNktCQUdwX2JLWmVzeVFlaDdQUFVuUnJIMVBsN1k5LTA3NDNRN3YweWl4RC1ET3RBUW4wcUFvY01hQTg5b2QtaU1PaTlINUgyb29fWTJWdjJWXzBVOG1SRGFZWHRnLUsxUHE3SHJ0a3dkWlVSU3pIYUNrNEVhSU95bnhWank1QmxMM1Bqcl8za2FySE1nZmNGNWEtR1RWNFpsSHMzZTEw?oc=5",
-      "source": "Google News",
-      "category": "news",
-      "published": "Fri, 04 Dec 2026 15:16:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbVh1RzE0N2Y0Sms2dm90QlFFLW5na3dpd1llQ01jVklReGpZYzBIeFUxYjBSNktCQUdwX2JLWmVzeVFlaDdQUFVuUnJIMVBsN1k5LTA3NDNRN3YweWl4RC1ET3RBUW4wcUFvY01hQTg5b2QtaU1PaTlINUgyb29fWTJWdjJWXzBVOG1SRGFZWHRnLUsxUHE3SHJ0a3dkWlVSU3pIYUNrNEVhSU95bnhWank1QmxMM1Bqcl"
-    },
-    {
-      "title": "Pandora App: innovación digital apuesta por la prevención en salud mental a través de tecnología personalizada - Noticias UdeC",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNXhnb3c4QVRNSzcyWDItaTB2QTVKRjZuUW9NTFd2ODJRYURma2tMbFJNcUc0eS1TamFkYkdHODFHekNnSlVXQzkyODlDb0lsVl8zWTZvVFlTdGMwUko3dmtpM19tNmpsRzd0Vi1kbnFTYlJVZERnbXJnQ1Y4QTRudjhaYkkwRThFNEF5NWpuU2RuaWZtT1dsVVVpV3dzWDlEY2piYjMtZGFyT0Q0M0xGWnNBTWhJNEt6U3hweUx2cG1WLXVzUGJBZ1VnbW5RV1VG?oc=5",
-      "source": "Google News",
-      "category": "news",
-      "published": "Mon, 25 May 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNXhnb3c4QVRNSzcyWDItaTB2QTVKRjZuUW9NTFd2ODJRYURma2tMbFJNcUc0eS1TamFkYkdHODFHekNnSlVXQzkyODlDb0lsVl8zWTZvVFlTdGMwUko3dmtpM19tNmpsRzd0Vi1kbnFTYlJVZERnbXJnQ1Y4QTRudjhaYkkwRThFNEF5NWpuU2RuaWZtT1dsVVVpV3dzWDlEY2piYjMtZGFyT0Q0M0xGWnNBTWhJNEt6U3"
     }
   ],
   "count": 14
